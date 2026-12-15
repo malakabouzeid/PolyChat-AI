@@ -1,0 +1,22 @@
+{
+    "project": "PolyChat AI",
+    "dataset": "Multi3WOZ",
+    "seed": 42,
+    "full_test_samples": 12464,
+    "generation_samples_per_model": 400,
+    "english_generation_samples": 200,
+    "arabic_generation_samples": 200,
+    "total_generated_responses": 1200,
+    "generation_batch_size": 4,
+    "full_test_loss_evaluated": true,
+    "rag_enabled": false,
+    "model_retraining": false,
+    "training_histories_recovered": [
+        "LSTM",
+        "Custom Transformer"
+    ],
+    "training_history_sources": {
+        "LSTM": "Memory: lstm_final_history",
+        "Custom Transformer": "Memory: transformer_final_history"
+    }
+}

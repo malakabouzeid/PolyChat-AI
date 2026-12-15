@@ -1,0 +1,5 @@
+﻿approach,language,questions,answerable_questions,out_of_scope_questions,strict_success_percent,retrieval_hit_percent,source_hit_percent,source_precision_percent,out_of_scope_rejection_percent,provenance_percent,generator_calls,fallback_count,fallback_percent,mean_retrieval_ms,mean_generation_ms,mean_total_ms,median_total_ms
+Extractive Baseline,en,8,6,2,100.0,100.0,100.0,100.0,100.0,100.0,0,0,,2.8222861250242204,0.0,2.8264362499612616,2.7576609998050117
+Extractive Baseline,ar,8,6,2,75.0,83.33333333333334,66.66666666666666,80.0,100.0,100.0,0,0,,1.8190163750091415,0.0,1.8251678750402789,1.868487000137975
+Generative RAG,en,8,6,2,87.5,100.0,100.0,87.5,100.0,100.0,6,0,0.0,2.1670041249421956,290.16869037491233,293.9016081250543,307.52746200005276
+Generative RAG,ar,8,6,2,62.5,83.33333333333334,83.33333333333334,71.42857142857143,100.0,100.0,5,0,0.0,1.5274531249929169,258.0492696249621,261.0383624999031,310.5602959999487

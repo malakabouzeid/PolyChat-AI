@@ -1,0 +1,11 @@
+{
+    "vocab_size": 16000,
+    "pad_id": 0,
+    "unk_id": 1,
+    "bos_id": 2,
+    "eos_id": 3,
+    "en_id": 4,
+    "ar_id": 5,
+    "user_id": 6,
+    "system_id": 7
+}

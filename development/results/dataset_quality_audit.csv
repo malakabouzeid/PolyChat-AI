@@ -1,0 +1,7 @@
+Language,Split,Total dialogues,Valid dialogues,Invalid dialogues,Speaker mismatch
+English,train,7440,7439,1,1
+English,validation,860,860,0,0
+English,test,860,860,0,0
+Arabic,train,7440,7439,1,1
+Arabic,validation,860,860,0,0
+Arabic,test,860,860,0,0

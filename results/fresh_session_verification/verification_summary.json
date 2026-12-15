@@ -1,0 +1,10 @@
+{
+    "models_restored": 3,
+    "inference_checks_passed": 6,
+    "inference_checks_total": 6,
+    "rag_checks_passed": 2,
+    "rag_checks_total": 2,
+    "knowledge_records": 6100,
+    "device": "cuda",
+    "training_performed": false
+}

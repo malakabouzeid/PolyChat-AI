@@ -1,0 +1,9 @@
+{
+  "model_id": "Qwen/Qwen2.5-1.5B-Instruct",
+  "revision": null,
+  "parameters": 1543714304,
+  "weights_included": false,
+  "fine_tuned": false,
+  "purpose": "Documentation evidence selection",
+  "default_approach": "extractive"
+}

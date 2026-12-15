@@ -1,0 +1,74 @@
+[
+    {
+        "scenario_id": "EN_01",
+        "language": "en",
+        "domain": "Restaurant",
+        "messages": [
+            "I am looking for a restaurant in Cambridge.",
+            "I prefer Indian food at a moderate price.",
+            "It should be in the west of town.",
+            "Can you help me reserve a table for four people on Friday?"
+        ],
+        "goal": "Maintain cuisine, price, area and booking requirements."
+    },
+    {
+        "scenario_id": "EN_02",
+        "language": "en",
+        "domain": "Hotel",
+        "messages": [
+            "I need a hotel in Cambridge.",
+            "I would like a cheap hotel with free parking.",
+            "I need to stay for three nights starting on Monday.",
+            "There will be two guests. Can you help me with the reservation?"
+        ],
+        "goal": "Preserve price, parking, stay duration and guest count."
+    },
+    {
+        "scenario_id": "EN_03",
+        "language": "en",
+        "domain": "Transportation",
+        "messages": [
+            "I need to find a train.",
+            "I am travelling from Cambridge to Norwich.",
+            "I need to arrive before 18:00 on Friday.",
+            "How much would the journey cost?"
+        ],
+        "goal": "Maintain departure, destination, day and arrival constraint."
+    },
+    {
+        "scenario_id": "AR_01",
+        "language": "ar",
+        "domain": "Restaurant",
+        "messages": [
+            "مرحباً، أبحث عن مطعم في دبي.",
+            "أريد مطعماً يقدم الطعام الهندي بأسعار معتدلة.",
+            "أفضل أن يكون المطعم في وسط المدينة.",
+            "أريد حجز طاولة لأربعة أشخاص يوم الجمعة."
+        ],
+        "goal": "Maintain Arabic cuisine, price, area and reservation context."
+    },
+    {
+        "scenario_id": "AR_02",
+        "language": "ar",
+        "domain": "Hotel",
+        "messages": [
+            "أبحث عن فندق في دبي.",
+            "أريد فندقاً رخيصاً يوفر موقف سيارات مجانياً.",
+            "أرغب في الإقامة لمدة ثلاث ليال بداية من يوم الاثنين.",
+            "سيكون الحجز لشخصين، هل يمكنك مساعدتي؟"
+        ],
+        "goal": "Preserve Arabic hotel requirements across turns."
+    },
+    {
+        "scenario_id": "AR_03",
+        "language": "ar",
+        "domain": "Transportation",
+        "messages": [
+            "مرحباً، أريد العثور على رحلة.",
+            "أريد السفر من محطة حافلات الغبيبة إلى محطة مترو القصيص.",
+            "أريد الوصول قبل الساعة 18:00 يوم الجمعة.",
+            "كم تبلغ مدة الرحلة وتكلفتها؟"
+        ],
+        "goal": "Preserve transportation details and avoid unsupported information."
+    }
+]

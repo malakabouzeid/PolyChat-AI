@@ -1,0 +1,7 @@
+﻿model,expected_language,detected_language,question,response,valid_response,language_match,latency_ms,passed
+LSTM,en,en,I need a cheap hotel.,I have found several options for you . Do you have a price range ?,True,True,3467.945865000047,True
+LSTM,ar,ar,أبحث عن فندق رخيص.,يوجد فندق فندق نوفوتيل. يمكنني مساعدتك في إجراء الحجز.,True,True,16.360756000040055,True
+Custom Transformer,en,en,I need a cheap hotel.,There are 10 cheap hotels in Cambridge . Do you have a particular area you 'd like to stay in ?,True,True,263.8765849999345,True
+Custom Transformer,ar,ar,أبحث عن فندق رخيص.,يوجد العديد من الخيارات. ما هي المنطقة التي تفضلها؟,True,True,44.66393699999571,True
+Pretrained mT5,en,en,I need a cheap hotel.,I have several options for you . Do you have a preference for price range or price range ?,True,True,634.1162149999491,True
+Pretrained mT5,ar,ar,أبحث عن فندق رخيص.,يوجد فندق رخيص في وسط المدينة. هل تريد مني مساعدتك في الحجز؟,True,True,346.67989200011107,True

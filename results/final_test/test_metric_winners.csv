@@ -1,0 +1,8 @@
+metric,best_model,value
+BLEU,Custom Transformer,12.208205357802125
+chrF,Custom Transformer,28.297878187101027
+ROUGE_L,Custom Transformer,0.3135984001721813
+Distinct_1,Custom Transformer,0.1476563749800032
+Distinct_2,Custom Transformer,0.351563835241839
+language_accuracy,"LSTM, Pretrained mT5",100.0
+unique_response_percent,Pretrained mT5,84.5

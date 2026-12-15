@@ -1,0 +1,11 @@
+{
+    "vocab_size": 16000,
+    "d_model": 256,
+    "num_heads": 4,
+    "num_encoder_layers": 3,
+    "num_decoder_layers": 3,
+    "d_ff": 1024,
+    "dropout": 0.15,
+    "pad_id": 0,
+    "max_length": 192
+}

@@ -1,0 +1,10 @@
+{
+    "vocab_size": 16000,
+    "embedding_dim": 192,
+    "encoder_hidden": 192,
+    "decoder_hidden": 384,
+    "attention_dim": 128,
+    "num_layers": 2,
+    "dropout": 0.25,
+    "pad_id": 0
+}

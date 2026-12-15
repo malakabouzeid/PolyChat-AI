@@ -1,0 +1,17 @@
+﻿question_id,Extractive Baseline,Generative RAG,change
+AR01,True,True,Unchanged
+AR02,False,False,Unchanged
+AR03,True,True,Unchanged
+AR04,True,True,Unchanged
+AR05,True,False,Regressed
+AR06,False,False,Unchanged
+EN01,True,False,Regressed
+EN02,True,True,Unchanged
+EN03,True,True,Unchanged
+EN04,True,True,Unchanged
+EN05,True,True,Unchanged
+EN06,True,True,Unchanged
+OOS01,True,True,Unchanged
+OOS02,True,True,Unchanged
+OOS03,True,True,Unchanged
+OOS04,True,True,Unchanged

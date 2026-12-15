@@ -1,0 +1,6 @@
+generated_output,correctly_rejected
+"{""ids"": [""invented.source""]}",True
+"{""ids"": ""quality.en""}",True
+"{""ids"": [123]}",True
+"{""ids"": [], ""extra_claim"": ""unsupported""}",True
+This is not valid JSON.,True

@@ -1,0 +1,574 @@
+{
+  "summary": [
+    {
+      "approach": "Extractive RAG",
+      "tests": 12,
+      "passed": 12,
+      "accuracy_pct": 100,
+      "strict_accuracy_pct": 100,
+      "english_accuracy_pct": 100,
+      "arabic_accuracy_pct": 100,
+      "out_of_scope_accuracy_pct": 100,
+      "provenance_accuracy_pct": 100,
+      "average_latency_ms": 1.92,
+      "fallback_count": 0
+    },
+    {
+      "approach": "Qwen-assisted RAG",
+      "tests": 12,
+      "passed": 11,
+      "accuracy_pct": 91.67,
+      "strict_accuracy_pct": 91.67,
+      "english_accuracy_pct": 100,
+      "arabic_accuracy_pct": 80.0,
+      "out_of_scope_accuracy_pct": 100,
+      "provenance_accuracy_pct": 100,
+      "average_latency_ms": 222.72,
+      "fallback_count": 0
+    }
+  ],
+  "predictions": [
+    {
+      "approach": "Extractive RAG",
+      "test_id": 1,
+      "question": "How do I change the chatbot model?",
+      "language": "en",
+      "answerable": true,
+      "expected_sources": [
+        "models.en",
+        "usage.en"
+      ],
+      "retrieved_sources": [
+        "models.en"
+      ],
+      "selected_sources": [
+        "models.en"
+      ],
+      "passed": true,
+      "strict_pass": true,
+      "provenance_pass": true,
+      "mode": "extractive",
+      "latency_ms": 1.9388000000617467,
+      "generator_error": null,
+      "answer": "PolyChat provides three models: LSTM with Bahdanau attention (13,324,992 parameters), a custom encoder-decoder Transformer (9,626,624 parameters), and fine-tuned mT5-small (300,176,768 parameters). The LSTM uses recurrent states; the Transformer uses manually implemented multi-head self-attention and cross-attention; mT5 uses multilingual pretraining. To change the chatbot model, open the Model dropdown and select its name. [models.en]"
+    },
+    {
+      "approach": "Extractive RAG",
+      "test_id": 2,
+      "question": "Which model performs best in Arabic?",
+      "language": "en",
+      "answerable": true,
+      "expected_sources": [
+        "quality.en"
+      ],
+      "retrieved_sources": [
+        "quality.en"
+      ],
+      "selected_sources": [
+        "quality.en"
+      ],
+      "passed": true,
+      "strict_pass": true,
+      "provenance_pass": true,
+      "mode": "extractive",
+      "latency_ms": 1.940600001034909,
+      "generator_error": null,
+      "answer": "The custom Transformer is the default because it achieved the highest overall test BLEU (12.2082), chrF (28.2979) and ROUGE-L (0.3136) among the three models. Its Arabic test BLEU was 14.3161, compared with mT5 at 8.8009 and LSTM at 8.2258. mT5 achieved the highest English test BLEU (10.9887). LSTM had the fastest measured batched inference, 7.28 ms per response. These scores use 400 held-out generation examples per model, not every possible conversation. [quality.en]"
+    },
+    {
+      "approach": "Extractive RAG",
+      "test_id": 3,
+      "question": "How does hybrid RAG retrieve records?",
+      "language": "en",
+      "answerable": true,
+      "expected_sources": [
+        "travel_rag.en"
+      ],
+      "retrieved_sources": [
+        "travel_rag.en"
+      ],
+      "selected_sources": [
+        "travel_rag.en"
+      ],
+      "passed": true,
+      "strict_pass": true,
+      "provenance_pass": true,
+      "mode": "extractive",
+      "latency_ms": 2.10970000080124,
+      "generator_error": null,
+      "answer": "Enable Hybrid RAG to retrieve matching records from the 6,100-record Multi3WOZ travel database. The retriever extracts supported constraints, filters records, and ranks candidates with character-level TF-IDF cosine similarity. The interface displays retrieved records separately from unverified neural responses. The database is static and cannot verify current prices, live availability or real reservations. [travel_rag.en]"
+    },
+    {
+      "approach": "Extractive RAG",
+      "test_id": 4,
+      "question": "How do I export my conversation?",
+      "language": "en",
+      "answerable": true,
+      "expected_sources": [
+        "export.en"
+      ],
+      "retrieved_sources": [
+        "export.en",
+        "usage.en"
+      ],
+      "selected_sources": [
+        "export.en"
+      ],
+      "passed": true,
+      "strict_pass": true,
+      "provenance_pass": true,
+      "mode": "extractive",
+      "latency_ms": 2.5592999991204124,
+      "generator_error": null,
+      "answer": "Use Download conversation CSV to save the messages and results from the current conversation. In the notebook interface, Export CSV writes the chat to the working output directory. Export before changing the model or clearing the conversation. Do not enter private contact information or real booking credentials. [export.en]"
+    },
+    {
+      "approach": "Extractive RAG",
+      "test_id": 5,
+      "question": "Can PolyChat make a real reservation?",
+      "language": "en",
+      "answerable": true,
+      "expected_sources": [
+        "limits.en"
+      ],
+      "retrieved_sources": [
+        "limits.en"
+      ],
+      "selected_sources": [
+        "limits.en"
+      ],
+      "passed": true,
+      "strict_pass": true,
+      "provenance_pass": true,
+      "mode": "extractive",
+      "latency_ms": 1.9950999994762242,
+      "generator_error": null,
+      "answer": "PolyChat AI is an educational simulation and cannot make real bookings, payments or reservations. Generated phone numbers, addresses, prices and booking references may be incorrect. Retrieved records describe a static dataset and are not live information. Parking availability does not imply free parking. Unsupported requests should be clarified or marked unverified. [limits.en]"
+    },
+    {
+      "approach": "Extractive RAG",
+      "test_id": 6,
+      "question": "How do I install the app?",
+      "language": "en",
+      "answerable": true,
+      "expected_sources": [
+        "setup.en"
+      ],
+      "retrieved_sources": [
+        "setup.en"
+      ],
+      "selected_sources": [
+        "setup.en"
+      ],
+      "passed": true,
+      "strict_pass": true,
+      "provenance_pass": true,
+      "mode": "extractive",
+      "latency_ms": 2.3770999996486353,
+      "generator_error": null,
+      "answer": "Extract the verified Cell 25 ZIP archive and select the PolyChat_AI directory containing models, tokenizers and rag. Install the dependencies and a compatible PyTorch build. Launch app.py with Streamlit. The inference loader verifies tokenizer IDs and parameter counts and restores the saved weights; no retraining is needed. A compatible GPU is recommended for mT5; CPU inference is supported but slower. [setup.en]"
+    },
+    {
+      "approach": "Extractive RAG",
+      "test_id": 7,
+      "question": "كيف أختار النموذج؟",
+      "language": "ar",
+      "answerable": true,
+      "expected_sources": [
+        "models.ar",
+        "usage.ar"
+      ],
+      "retrieved_sources": [
+        "models.ar",
+        "quality.ar",
+        "usage.ar"
+      ],
+      "selected_sources": [
+        "models.ar"
+      ],
+      "passed": true,
+      "strict_pass": true,
+      "provenance_pass": true,
+      "mode": "extractive",
+      "latency_ms": 1.2877999997726874,
+      "generator_error": null,
+      "answer": "يوفر بولي شات ثلاثة نماذج: LSTM مع انتباه باهداناو (13,324,992 معامل)، ومحول Transformer مخصص (9,626,624 معامل)، و mT5-small مدرب تدريباً إضافياً (300,176,768 معامل). يستخدم LSTM حالات متكررة، ويستخدم المحول الانتباه الذاتي متعدد الرؤوس والانتباه المتقاطع، ويستفيد mT5 من التدريب المسبق متعدد اللغات. لاختيار النموذج أو تغييره، افتح قائمة Model واختر اسم النموذج. [models.ar]"
+    },
+    {
+      "approach": "Extractive RAG",
+      "test_id": 8,
+      "question": "ما النموذج الأفضل في العربية؟",
+      "language": "ar",
+      "answerable": true,
+      "expected_sources": [
+        "quality.ar"
+      ],
+      "retrieved_sources": [
+        "quality.ar",
+        "usage.ar"
+      ],
+      "selected_sources": [
+        "quality.ar"
+      ],
+      "passed": true,
+      "strict_pass": true,
+      "provenance_pass": true,
+      "mode": "extractive",
+      "latency_ms": 1.4859999992040684,
+      "generator_error": null,
+      "answer": "المحول المخصص هو النموذج الافتراضي لأنه حقق أعلى BLEU إجمالي (12.2082) و chrF (28.2979) و ROUGE-L (0.3136) في الاختبار. بلغ BLEU العربي له 14.3161 مقابل 8.8009 لنموذج mT5 و8.2258 لنموذج LSTM. حقق mT5 أعلى BLEU إنجليزي (10.9887). كان LSTM الأسرع في الاستدلال الدفعي بمتوسط 7.28 مللي ثانية لكل رد. تستند النتائج إلى 400 مثال اختبار لكل نموذج ولا تضمن الجودة في كل محادثة. [quality.ar]"
+    },
+    {
+      "approach": "Extractive RAG",
+      "test_id": 9,
+      "question": "كيف أصدر المحادثة؟",
+      "language": "ar",
+      "answerable": true,
+      "expected_sources": [
+        "export.ar"
+      ],
+      "retrieved_sources": [
+        "export.ar",
+        "usage.ar"
+      ],
+      "selected_sources": [
+        "export.ar"
+      ],
+      "passed": true,
+      "strict_pass": true,
+      "provenance_pass": true,
+      "mode": "extractive",
+      "latency_ms": 2.2547999997186707,
+      "generator_error": null,
+      "answer": "استخدم Download conversation CSV لتنزيل الرسائل والنتائج من المحادثة الحالية. في واجهة الدفتر يكتب زر Export CSV المحادثة في مجلد المخرجات. صدّر المحادثة قبل تغيير النموذج أو مسحها. لا تدخل بيانات اتصال خاصة أو بيانات حجز حقيقية. [export.ar]"
+    },
+    {
+      "approach": "Extractive RAG",
+      "test_id": 10,
+      "question": "هل ينفذ حجوزات حقيقية؟",
+      "language": "ar",
+      "answerable": true,
+      "expected_sources": [
+        "limits.ar"
+      ],
+      "retrieved_sources": [
+        "limits.ar"
+      ],
+      "selected_sources": [
+        "limits.ar"
+      ],
+      "passed": true,
+      "strict_pass": true,
+      "provenance_pass": true,
+      "mode": "extractive",
+      "latency_ms": 1.3608000008389354,
+      "generator_error": null,
+      "answer": "بولي شات محاكاة تعليمية ولا ينفذ حجوزات أو مدفوعات حقيقية. قد تكون أرقام الهاتف والعناوين والأسعار والأرقام المرجعية المولدة غير صحيحة. السجلات المسترجعة من بيانات ثابتة وليست معلومات مباشرة. وجود موقف سيارات لا يعني أنه مجاني. يجب توضيح الطلبات غير المدعومة أو الإشارة إلى عدم التحقق منها. [limits.ar]"
+    },
+    {
+      "approach": "Extractive RAG",
+      "test_id": 11,
+      "question": "What is the population of Mars?",
+      "language": "en",
+      "answerable": false,
+      "expected_sources": [],
+      "retrieved_sources": [],
+      "selected_sources": [],
+      "passed": true,
+      "strict_pass": true,
+      "provenance_pass": true,
+      "mode": "abstained",
+      "latency_ms": 2.279399999679299,
+      "generator_error": null,
+      "answer": "I could not find sufficient information in the application documentation."
+    },
+    {
+      "approach": "Extractive RAG",
+      "test_id": 12,
+      "question": "ما عاصمة اليابان؟",
+      "language": "ar",
+      "answerable": false,
+      "expected_sources": [],
+      "retrieved_sources": [],
+      "selected_sources": [],
+      "passed": true,
+      "strict_pass": true,
+      "provenance_pass": true,
+      "mode": "abstained",
+      "latency_ms": 1.425599999492988,
+      "generator_error": null,
+      "answer": "لم أجد معلومات كافية في دليل التطبيق."
+    },
+    {
+      "approach": "Qwen-assisted RAG",
+      "test_id": 1,
+      "question": "How do I change the chatbot model?",
+      "language": "en",
+      "answerable": true,
+      "expected_sources": [
+        "models.en",
+        "usage.en"
+      ],
+      "retrieved_sources": [
+        "models.en"
+      ],
+      "selected_sources": [
+        "models.en"
+      ],
+      "passed": true,
+      "strict_pass": true,
+      "provenance_pass": true,
+      "mode": "generative_evidence_selection",
+      "latency_ms": 592.0003999999608,
+      "generator_error": null,
+      "answer": "PolyChat provides three models: LSTM with Bahdanau attention (13,324,992 parameters), a custom encoder-decoder Transformer (9,626,624 parameters), and fine-tuned mT5-small (300,176,768 parameters). The LSTM uses recurrent states; the Transformer uses manually implemented multi-head self-attention and cross-attention; mT5 uses multilingual pretraining. To change the chatbot model, open the Model dropdown and select its name. [models.en]"
+    },
+    {
+      "approach": "Qwen-assisted RAG",
+      "test_id": 2,
+      "question": "Which model performs best in Arabic?",
+      "language": "en",
+      "answerable": true,
+      "expected_sources": [
+        "quality.en"
+      ],
+      "retrieved_sources": [
+        "quality.en"
+      ],
+      "selected_sources": [
+        "quality.en"
+      ],
+      "passed": true,
+      "strict_pass": true,
+      "provenance_pass": true,
+      "mode": "generative_evidence_selection",
+      "latency_ms": 235.16620000009425,
+      "generator_error": null,
+      "answer": "The custom Transformer is the default because it achieved the highest overall test BLEU (12.2082), chrF (28.2979) and ROUGE-L (0.3136) among the three models. Its Arabic test BLEU was 14.3161, compared with mT5 at 8.8009 and LSTM at 8.2258. mT5 achieved the highest English test BLEU (10.9887). LSTM had the fastest measured batched inference, 7.28 ms per response. These scores use 400 held-out generation examples per model, not every possible conversation. [quality.en]"
+    },
+    {
+      "approach": "Qwen-assisted RAG",
+      "test_id": 3,
+      "question": "How does hybrid RAG retrieve records?",
+      "language": "en",
+      "answerable": true,
+      "expected_sources": [
+        "travel_rag.en"
+      ],
+      "retrieved_sources": [
+        "travel_rag.en"
+      ],
+      "selected_sources": [
+        "travel_rag.en"
+      ],
+      "passed": true,
+      "strict_pass": true,
+      "provenance_pass": true,
+      "mode": "generative_evidence_selection",
+      "latency_ms": 237.95610000161105,
+      "generator_error": null,
+      "answer": "Enable Hybrid RAG to retrieve matching records from the 6,100-record Multi3WOZ travel database. The retriever extracts supported constraints, filters records, and ranks candidates with character-level TF-IDF cosine similarity. The interface displays retrieved records separately from unverified neural responses. The database is static and cannot verify current prices, live availability or real reservations. [travel_rag.en]"
+    },
+    {
+      "approach": "Qwen-assisted RAG",
+      "test_id": 4,
+      "question": "How do I export my conversation?",
+      "language": "en",
+      "answerable": true,
+      "expected_sources": [
+        "export.en"
+      ],
+      "retrieved_sources": [
+        "export.en",
+        "usage.en"
+      ],
+      "selected_sources": [
+        "export.en"
+      ],
+      "passed": true,
+      "strict_pass": true,
+      "provenance_pass": true,
+      "mode": "generative_evidence_selection",
+      "latency_ms": 252.4420999998256,
+      "generator_error": null,
+      "answer": "Use Download conversation CSV to save the messages and results from the current conversation. In the notebook interface, Export CSV writes the chat to the working output directory. Export before changing the model or clearing the conversation. Do not enter private contact information or real booking credentials. [export.en]"
+    },
+    {
+      "approach": "Qwen-assisted RAG",
+      "test_id": 5,
+      "question": "Can PolyChat make a real reservation?",
+      "language": "en",
+      "answerable": true,
+      "expected_sources": [
+        "limits.en"
+      ],
+      "retrieved_sources": [
+        "limits.en"
+      ],
+      "selected_sources": [
+        "limits.en"
+      ],
+      "passed": true,
+      "strict_pass": true,
+      "provenance_pass": true,
+      "mode": "generative_evidence_selection",
+      "latency_ms": 169.99119999854884,
+      "generator_error": null,
+      "answer": "PolyChat AI is an educational simulation and cannot make real bookings, payments or reservations. Generated phone numbers, addresses, prices and booking references may be incorrect. Retrieved records describe a static dataset and are not live information. Parking availability does not imply free parking. Unsupported requests should be clarified or marked unverified. [limits.en]"
+    },
+    {
+      "approach": "Qwen-assisted RAG",
+      "test_id": 6,
+      "question": "How do I install the app?",
+      "language": "en",
+      "answerable": true,
+      "expected_sources": [
+        "setup.en"
+      ],
+      "retrieved_sources": [
+        "setup.en"
+      ],
+      "selected_sources": [
+        "setup.en"
+      ],
+      "passed": true,
+      "strict_pass": true,
+      "provenance_pass": true,
+      "mode": "generative_evidence_selection",
+      "latency_ms": 172.11180000049353,
+      "generator_error": null,
+      "answer": "Extract the verified Cell 25 ZIP archive and select the PolyChat_AI directory containing models, tokenizers and rag. Install the dependencies and a compatible PyTorch build. Launch app.py with Streamlit. The inference loader verifies tokenizer IDs and parameter counts and restores the saved weights; no retraining is needed. A compatible GPU is recommended for mT5; CPU inference is supported but slower. [setup.en]"
+    },
+    {
+      "approach": "Qwen-assisted RAG",
+      "test_id": 7,
+      "question": "كيف أختار النموذج؟",
+      "language": "ar",
+      "answerable": true,
+      "expected_sources": [
+        "models.ar",
+        "usage.ar"
+      ],
+      "retrieved_sources": [
+        "models.ar",
+        "quality.ar",
+        "usage.ar"
+      ],
+      "selected_sources": [
+        "models.ar"
+      ],
+      "passed": true,
+      "strict_pass": true,
+      "provenance_pass": true,
+      "mode": "generative_evidence_selection",
+      "latency_ms": 316.1930999995093,
+      "generator_error": null,
+      "answer": "يوفر بولي شات ثلاثة نماذج: LSTM مع انتباه باهداناو (13,324,992 معامل)، ومحول Transformer مخصص (9,626,624 معامل)، و mT5-small مدرب تدريباً إضافياً (300,176,768 معامل). يستخدم LSTM حالات متكررة، ويستخدم المحول الانتباه الذاتي متعدد الرؤوس والانتباه المتقاطع، ويستفيد mT5 من التدريب المسبق متعدد اللغات. لاختيار النموذج أو تغييره، افتح قائمة Model واختر اسم النموذج. [models.ar]"
+    },
+    {
+      "approach": "Qwen-assisted RAG",
+      "test_id": 8,
+      "question": "ما النموذج الأفضل في العربية؟",
+      "language": "ar",
+      "answerable": true,
+      "expected_sources": [
+        "quality.ar"
+      ],
+      "retrieved_sources": [
+        "quality.ar",
+        "usage.ar"
+      ],
+      "selected_sources": [
+        "quality.ar"
+      ],
+      "passed": true,
+      "strict_pass": true,
+      "provenance_pass": true,
+      "mode": "generative_evidence_selection",
+      "latency_ms": 254.7441999995499,
+      "generator_error": null,
+      "answer": "المحول المخصص هو النموذج الافتراضي لأنه حقق أعلى BLEU إجمالي (12.2082) و chrF (28.2979) و ROUGE-L (0.3136) في الاختبار. بلغ BLEU العربي له 14.3161 مقابل 8.8009 لنموذج mT5 و8.2258 لنموذج LSTM. حقق mT5 أعلى BLEU إنجليزي (10.9887). كان LSTM الأسرع في الاستدلال الدفعي بمتوسط 7.28 مللي ثانية لكل رد. تستند النتائج إلى 400 مثال اختبار لكل نموذج ولا تضمن الجودة في كل محادثة. [quality.ar]"
+    },
+    {
+      "approach": "Qwen-assisted RAG",
+      "test_id": 9,
+      "question": "كيف أصدر المحادثة؟",
+      "language": "ar",
+      "answerable": true,
+      "expected_sources": [
+        "export.ar"
+      ],
+      "retrieved_sources": [
+        "export.ar",
+        "usage.ar"
+      ],
+      "selected_sources": [
+        "usage.ar"
+      ],
+      "passed": false,
+      "strict_pass": false,
+      "provenance_pass": true,
+      "mode": "generative_evidence_selection",
+      "latency_ms": 240.0286000010965,
+      "generator_error": null,
+      "answer": "استخدم وضع مساعد السفر للمحادثات السياحية وخدمة العملاء. اكتب رسالة واختر الإنجليزية أو العربية أو الكشف التلقائي عن اللغة، ثم اختر النموذج واضغط إرسال. تغيير النموذج أو اللغة أو إعداد الاسترجاع يبدأ محادثة جديدة. استخدم زر مسح المحادثة للبدء من جديد. [usage.ar]"
+    },
+    {
+      "approach": "Qwen-assisted RAG",
+      "test_id": 10,
+      "question": "هل ينفذ حجوزات حقيقية؟",
+      "language": "ar",
+      "answerable": true,
+      "expected_sources": [
+        "limits.ar"
+      ],
+      "retrieved_sources": [
+        "limits.ar"
+      ],
+      "selected_sources": [
+        "limits.ar"
+      ],
+      "passed": true,
+      "strict_pass": true,
+      "provenance_pass": true,
+      "mode": "generative_evidence_selection",
+      "latency_ms": 197.35489999948186,
+      "generator_error": null,
+      "answer": "بولي شات محاكاة تعليمية ولا ينفذ حجوزات أو مدفوعات حقيقية. قد تكون أرقام الهاتف والعناوين والأسعار والأرقام المرجعية المولدة غير صحيحة. السجلات المسترجعة من بيانات ثابتة وليست معلومات مباشرة. وجود موقف سيارات لا يعني أنه مجاني. يجب توضيح الطلبات غير المدعومة أو الإشارة إلى عدم التحقق منها. [limits.ar]"
+    },
+    {
+      "approach": "Qwen-assisted RAG",
+      "test_id": 11,
+      "question": "What is the population of Mars?",
+      "language": "en",
+      "answerable": false,
+      "expected_sources": [],
+      "retrieved_sources": [],
+      "selected_sources": [],
+      "passed": true,
+      "strict_pass": true,
+      "provenance_pass": true,
+      "mode": "abstained",
+      "latency_ms": 2.7894000013475306,
+      "generator_error": null,
+      "answer": "I could not find sufficient information in the application documentation."
+    },
+    {
+      "approach": "Qwen-assisted RAG",
+      "test_id": 12,
+      "question": "ما عاصمة اليابان؟",
+      "language": "ar",
+      "answerable": false,
+      "expected_sources": [],
+      "retrieved_sources": [],
+      "selected_sources": [],
+      "passed": true,
+      "strict_pass": true,
+      "provenance_pass": true,
+      "mode": "abstained",
+      "latency_ms": 1.9004000005224952,
+      "generator_error": null,
+      "answer": "لم أجد معلومات كافية في دليل التطبيق."
+    }
+  ]
+}

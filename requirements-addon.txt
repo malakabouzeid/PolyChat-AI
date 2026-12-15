@@ -1,0 +1,7 @@
+# Use original archive requirements.txt first and a compatible PyTorch build.
+streamlit>=1.35,<2
+scikit-learn
+pandas
+numpy
+sentencepiece
+transformers

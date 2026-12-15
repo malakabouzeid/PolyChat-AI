@@ -1,0 +1,29 @@
+﻿question,language,mode,retrieved_ids,selected_ids,validation_passed,retrieval_ms,generation_ms,total_ms,answer
+"Explain the architectures of LSTM, Transformer and mT5.",en,generative_evidence_selection,"models.en, quality.en","models.en, quality.en",True,3.071712000064508,527.9100269999617,534.6080289998554,"Select or change a chatbot model and understand its architecture
+
+PolyChat provides three models: LSTM with Bahdanau attention (13,324,992 parameters), a custom encoder-decoder Transformer (9,626,624 parameters), and fine-tuned mT5-small (300,176,768 parameters). The LSTM uses recurrent states; the Transformer uses manually implemented multi-head self-attention and cross-attention; mT5 uses multilingual pretraining. To change the chatbot model, open the Model dropdown and select its name.
+
+[models.en]
+
+Model performance and recommended default
+
+The custom Transformer is the default because it achieved the highest overall test BLEU (12.2082), chrF (28.2979) and ROUGE-L (0.3136) among the three models. Its Arabic test BLEU was 14.3161, compared with mT5 at 8.8009 and LSTM at 8.2258. mT5 achieved the highest English test BLEU (10.9887). LSTM had the fastest measured batched inference, 7.28 ms per response. These scores use 400 held-out generation examples per model, not every possible conversation.
+
+[quality.en]"
+Which model performs best in Arabic?,en,generative_evidence_selection,quality.en,quality.en,True,2.156473000013648,305.2451989999554,309.23124999981155,"Model performance and recommended default
+
+The custom Transformer is the default because it achieved the highest overall test BLEU (12.2082), chrF (28.2979) and ROUGE-L (0.3136) among the three models. Its Arabic test BLEU was 14.3161, compared with mT5 at 8.8009 and LSTM at 8.2258. mT5 achieved the highest English test BLEU (10.9887). LSTM had the fastest measured batched inference, 7.28 ms per response. These scores use 400 held-out generation examples per model, not every possible conversation.
+
+[quality.en]"
+كيف أصدر المحادثة؟,ar,generative_evidence_selection,"export.ar, usage.ar","export.ar, usage.ar",True,1.4663559998098208,464.8146059998908,468.4812550001425,"تصدير المحادثة والخصوصية
+
+استخدم Download conversation CSV لتنزيل الرسائل والنتائج من المحادثة الحالية. في واجهة الدفتر يكتب زر Export CSV المحادثة في مجلد المخرجات. صدّر المحادثة قبل تغيير النموذج أو مسحها. لا تدخل بيانات اتصال خاصة أو بيانات حجز حقيقية.
+
+[export.ar]
+
+استخدام بولي شات
+
+استخدم وضع مساعد السفر للمحادثات السياحية وخدمة العملاء. اكتب رسالة واختر الإنجليزية أو العربية أو الكشف التلقائي عن اللغة، ثم اختر النموذج واضغط إرسال. تغيير النموذج أو اللغة أو إعداد الاسترجاع يبدأ محادثة جديدة. استخدم زر مسح المحادثة للبدء من جديد.
+
+[usage.ar]"
+Who invented the telephone?,en,abstained_no_evidence,,,,1.8840239999917685,0.0,1.8862100000660575,I could not find sufficient information in the application documentation.

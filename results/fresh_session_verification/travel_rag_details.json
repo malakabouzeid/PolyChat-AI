@@ -1,0 +1,74 @@
+[
+    {
+        "question": "I want an Indian restaurant in the west at a moderate price.",
+        "result": {
+            "response": "There are no Indian restaurants in the west . Would you like to try a different area or price range ?",
+            "model_input": "[EN] [SYSTEM] Database information: name: meghna | food: indian | area: west | pricerange: moderate | address: 205 Victoria Road Chesterton | phone: 01223727410 [USER] I want an Indian restaurant in the west at a moderate price.",
+            "response_time_ms": 83.57758600004672,
+            "detected_language": "en",
+            "valid_response": true,
+            "rag_enabled": true,
+            "retrieval_status": "matched",
+            "constraints": {
+                "area": "west",
+                "pricerange": "moderate",
+                "food": "indian"
+            },
+            "unresolved": [],
+            "matching_records": 1,
+            "retrieved_sources": [
+                {
+                    "document_id": "en_restaurant_00069",
+                    "language": "en",
+                    "domain": "restaurant",
+                    "source": "data/English/restaurant_db.json",
+                    "similarity": 0.2660238444805145,
+                    "document": "address: 205 Victoria Road Chesterton | area: west | food: indian | id: 19267 | location: [52.215077, 0.112421] | name: meghna | phone: 01223727410 | postcode: cb43lf | pricerange: moderate | type: restaurant",
+                    "record": {
+                        "address": "205 Victoria Road Chesterton",
+                        "area": "west",
+                        "food": "indian",
+                        "id": "19267",
+                        "location": [
+                            52.215077,
+                            0.112421
+                        ],
+                        "name": "meghna",
+                        "phone": "01223727410",
+                        "postcode": "cb43lf",
+                        "pricerange": "moderate",
+                        "type": "restaurant"
+                    }
+                }
+            ],
+            "rag_evidence_supplied": true,
+            "generation_fact_verified": false,
+            "retrieval_time_ms": 26.57073099999252,
+            "total_response_time_ms": 110.80254800003786
+        }
+    },
+    {
+        "question": "أريد مطعماً هندياً بأسعار معتدلة في وسط المدينة.",
+        "result": {
+            "response": "يوجد العديد من المطاعم الهندية في وسط المدينة. ما هي ميزانيتك؟",
+            "model_input": "[AR] [USER] أريد مطعماً هندياً بأسعار معتدلة في وسط المدينة.",
+            "response_time_ms": 51.43744600013633,
+            "detected_language": "ar",
+            "valid_response": true,
+            "rag_enabled": true,
+            "retrieval_status": "no_match",
+            "constraints": {
+                "area": "centre",
+                "pricerange": "moderate",
+                "food": "indian"
+            },
+            "unresolved": [],
+            "matching_records": 0,
+            "retrieved_sources": [],
+            "rag_evidence_supplied": false,
+            "generation_fact_verified": false,
+            "retrieval_time_ms": 15.168335999987903,
+            "total_response_time_ms": 67.16556999981549
+        }
+    }
+]

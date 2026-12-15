@@ -1,0 +1,8 @@
+Metric,Best Model,Best Value
+BLEU,Custom Transformer,12.489792728562527
+chrF,Custom Transformer,28.88153955128302
+ROUGE_L,Custom Transformer,0.32898912822194915
+Distinct_1,Custom Transformer,0.21044045676998369
+Distinct_2,Custom Transformer,0.45759162303664924
+language_accuracy,"LSTM with Bahdanau Attention, Custom Transformer",100.0
+unique_response_percent,Custom Transformer,90.0

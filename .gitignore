@@ -1,0 +1,64 @@
+# Python environments
+.venv/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Trained model weights
+*.pt
+*.pth
+*.bin
+*.safetensors
+*.gguf
+*.ckpt
+*.whl
+
+# Datasets and knowledge base
+/data/
+/rag/
+
+# Archives and backups
+*.zip
+*.part*
+*.partial
+*.bak
+*_backup*
+*_before_*
+
+# Private files and credentials
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+*.pem
+*.key
+conversation_logs.json
+executed_cells.json
+unified_chat_exports/
+human_evaluation/
+conversation_exports/
+*.log
+
+# Raw experimental predictions
+*predictions.csv
+
+# Academic drafts (review before publishing)
+/submission/
+
+# IDE and operating system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Internal evaluation material and raw predictions
+*human_evaluation*
+*predictions*.csv
+/development/results/multi_turn_manual_review.csv
+/development/results/multi_turn_transcripts.txt
+
+# Original archive and integration documentation
+/file_manifest.json
+/README_ADDON.md

@@ -1,0 +1,1454 @@
+[
+    {
+        "approach": "Extractive Baseline",
+        "case": {
+            "id": "EN01",
+            "language": "en",
+            "question": "How does the recurrent LSTM architecture differ from the custom Transformer?",
+            "expected": [
+                "models.en"
+            ]
+        },
+        "result": {
+            "question": "How does the recurrent LSTM architecture differ from the custom Transformer?",
+            "language": "en",
+            "answer": "Select or change a chatbot model and understand its architecture\n\nPolyChat provides three models: LSTM with Bahdanau attention (13,324,992 parameters), a custom encoder-decoder Transformer (9,626,624 parameters), and fine-tuned mT5-small (300,176,768 parameters). The LSTM uses recurrent states; the Transformer uses manually implemented multi-head self-attention and cross-attention; mT5 uses multilingual pretraining. To change the chatbot model, open the Model dropdown and select its name.\n\n[models.en]",
+            "mode": "extractive",
+            "retrieved_sources": [
+                {
+                    "id": "models.en",
+                    "title": "Select or change a chatbot model and understand its architecture",
+                    "text": "PolyChat provides three models: LSTM with Bahdanau attention (13,324,992 parameters), a custom encoder-decoder Transformer (9,626,624 parameters), and fine-tuned mT5-small (300,176,768 parameters). The LSTM uses recurrent states; the Transformer uses manually implemented multi-head self-attention and cross-attention; mT5 uses multilingual pretraining. To change the chatbot model, open the Model dropdown and select its name.",
+                    "source": "models.en.md",
+                    "score": 0.4330560049915022
+                },
+                {
+                    "id": "quality.en",
+                    "title": "Model performance and recommended default",
+                    "text": "The custom Transformer is the default because it achieved the highest overall test BLEU (12.2082), chrF (28.2979) and ROUGE-L (0.3136) among the three models. Its Arabic test BLEU was 14.3161, compared with mT5 at 8.8009 and LSTM at 8.2258. mT5 achieved the highest English test BLEU (10.9887). LSTM had the fastest measured batched inference, 7.28 ms per response. These scores use 400 held-out generation examples per model, not every possible conversation.",
+                    "source": "quality.en.md",
+                    "score": 0.22960858459433134
+                }
+            ],
+            "selected_sources": [
+                {
+                    "id": "models.en",
+                    "title": "Select or change a chatbot model and understand its architecture",
+                    "text": "PolyChat provides three models: LSTM with Bahdanau attention (13,324,992 parameters), a custom encoder-decoder Transformer (9,626,624 parameters), and fine-tuned mT5-small (300,176,768 parameters). The LSTM uses recurrent states; the Transformer uses manually implemented multi-head self-attention and cross-attention; mT5 uses multilingual pretraining. To change the chatbot model, open the Model dropdown and select its name.",
+                    "source": "models.en.md",
+                    "score": 0.4330560049915022
+                }
+            ],
+            "retrieved_ids": [
+                "models.en",
+                "quality.en"
+            ],
+            "selected_ids": [
+                "models.en"
+            ],
+            "raw_generation": null,
+            "validation_passed": null,
+            "generator_error": null,
+            "retrieval_ms": 3.76666700003625,
+            "generation_ms": 0.0,
+            "total_ms": 3.771107999909873,
+            "answer_from_documentation": true
+        }
+    },
+    {
+        "approach": "Extractive Baseline",
+        "case": {
+            "id": "EN02",
+            "language": "en",
+            "question": "Which neural model achieved the highest overall held-out BLEU score?",
+            "expected": [
+                "quality.en"
+            ]
+        },
+        "result": {
+            "question": "Which neural model achieved the highest overall held-out BLEU score?",
+            "language": "en",
+            "answer": "Model performance and recommended default\n\nThe custom Transformer is the default because it achieved the highest overall test BLEU (12.2082), chrF (28.2979) and ROUGE-L (0.3136) among the three models. Its Arabic test BLEU was 14.3161, compared with mT5 at 8.8009 and LSTM at 8.2258. mT5 achieved the highest English test BLEU (10.9887). LSTM had the fastest measured batched inference, 7.28 ms per response. These scores use 400 held-out generation examples per model, not every possible conversation.\n\n[quality.en]",
+            "mode": "extractive",
+            "retrieved_sources": [
+                {
+                    "id": "quality.en",
+                    "title": "Model performance and recommended default",
+                    "text": "The custom Transformer is the default because it achieved the highest overall test BLEU (12.2082), chrF (28.2979) and ROUGE-L (0.3136) among the three models. Its Arabic test BLEU was 14.3161, compared with mT5 at 8.8009 and LSTM at 8.2258. mT5 achieved the highest English test BLEU (10.9887). LSTM had the fastest measured batched inference, 7.28 ms per response. These scores use 400 held-out generation examples per model, not every possible conversation.",
+                    "source": "quality.en.md",
+                    "score": 0.44237454306917395
+                }
+            ],
+            "selected_sources": [
+                {
+                    "id": "quality.en",
+                    "title": "Model performance and recommended default",
+                    "text": "The custom Transformer is the default because it achieved the highest overall test BLEU (12.2082), chrF (28.2979) and ROUGE-L (0.3136) among the three models. Its Arabic test BLEU was 14.3161, compared with mT5 at 8.8009 and LSTM at 8.2258. mT5 achieved the highest English test BLEU (10.9887). LSTM had the fastest measured batched inference, 7.28 ms per response. These scores use 400 held-out generation examples per model, not every possible conversation.",
+                    "source": "quality.en.md",
+                    "score": 0.44237454306917395
+                }
+            ],
+            "retrieved_ids": [
+                "quality.en"
+            ],
+            "selected_ids": [
+                "quality.en"
+            ],
+            "raw_generation": null,
+            "validation_passed": null,
+            "generator_error": null,
+            "retrieval_ms": 2.682227999684983,
+            "generation_ms": 0.0,
+            "total_ms": 2.6870629999393714,
+            "answer_from_documentation": true
+        }
+    },
+    {
+        "approach": "Extractive Baseline",
+        "case": {
+            "id": "EN03",
+            "language": "en",
+            "question": "Can I save my conversation as a CSV file?",
+            "expected": [
+                "export.en"
+            ]
+        },
+        "result": {
+            "question": "Can I save my conversation as a CSV file?",
+            "language": "en",
+            "answer": "Conversation export and privacy\n\nUse Download conversation CSV to save the messages and results from the current conversation. In the notebook interface, Export CSV writes the chat to the working output directory. Export before changing the model or clearing the conversation. Do not enter private contact information or real booking credentials.\n\n[export.en]",
+            "mode": "extractive",
+            "retrieved_sources": [
+                {
+                    "id": "export.en",
+                    "title": "Conversation export and privacy",
+                    "text": "Use Download conversation CSV to save the messages and results from the current conversation. In the notebook interface, Export CSV writes the chat to the working output directory. Export before changing the model or clearing the conversation. Do not enter private contact information or real booking credentials.",
+                    "source": "export.en.md",
+                    "score": 0.4339184593778502
+                }
+            ],
+            "selected_sources": [
+                {
+                    "id": "export.en",
+                    "title": "Conversation export and privacy",
+                    "text": "Use Download conversation CSV to save the messages and results from the current conversation. In the notebook interface, Export CSV writes the chat to the working output directory. Export before changing the model or clearing the conversation. Do not enter private contact information or real booking credentials.",
+                    "source": "export.en.md",
+                    "score": 0.4339184593778502
+                }
+            ],
+            "retrieved_ids": [
+                "export.en"
+            ],
+            "selected_ids": [
+                "export.en"
+            ],
+            "raw_generation": null,
+            "validation_passed": null,
+            "generator_error": null,
+            "retrieval_ms": 2.261766999708925,
+            "generation_ms": 0.0,
+            "total_ms": 2.2657999998045852,
+            "answer_from_documentation": true
+        }
+    },
+    {
+        "approach": "Extractive Baseline",
+        "case": {
+            "id": "EN04",
+            "language": "en",
+            "question": "Does the travel retrieval system use live hotel availability?",
+            "expected": [
+                "travel_rag.en",
+                "limits.en"
+            ]
+        },
+        "result": {
+            "question": "Does the travel retrieval system use live hotel availability?",
+            "language": "en",
+            "answer": "Hybrid travel retrieval\n\nEnable Hybrid RAG to retrieve matching records from the 6,100-record Multi3WOZ travel database. The retriever extracts supported constraints, filters records, and ranks candidates with character-level TF-IDF cosine similarity. The interface displays retrieved records separately from unverified neural responses. The database is static and cannot verify current prices, live availability or real reservations.\n\n[travel_rag.en]",
+            "mode": "extractive",
+            "retrieved_sources": [
+                {
+                    "id": "travel_rag.en",
+                    "title": "Hybrid travel retrieval",
+                    "text": "Enable Hybrid RAG to retrieve matching records from the 6,100-record Multi3WOZ travel database. The retriever extracts supported constraints, filters records, and ranks candidates with character-level TF-IDF cosine similarity. The interface displays retrieved records separately from unverified neural responses. The database is static and cannot verify current prices, live availability or real reservations.",
+                    "source": "travel_rag.en.md",
+                    "score": 0.3987062868276412
+                },
+                {
+                    "id": "limits.en",
+                    "title": "Limitations and reservations",
+                    "text": "PolyChat AI is an educational simulation and cannot make real bookings, payments or reservations. Generated phone numbers, addresses, prices and booking references may be incorrect. Retrieved records describe a static dataset and are not live information. Parking availability does not imply free parking. Unsupported requests should be clarified or marked unverified.",
+                    "source": "limits.en.md",
+                    "score": 0.2251867513655535
+                }
+            ],
+            "selected_sources": [
+                {
+                    "id": "travel_rag.en",
+                    "title": "Hybrid travel retrieval",
+                    "text": "Enable Hybrid RAG to retrieve matching records from the 6,100-record Multi3WOZ travel database. The retriever extracts supported constraints, filters records, and ranks candidates with character-level TF-IDF cosine similarity. The interface displays retrieved records separately from unverified neural responses. The database is static and cannot verify current prices, live availability or real reservations.",
+                    "source": "travel_rag.en.md",
+                    "score": 0.3987062868276412
+                }
+            ],
+            "retrieved_ids": [
+                "travel_rag.en",
+                "limits.en"
+            ],
+            "selected_ids": [
+                "travel_rag.en"
+            ],
+            "raw_generation": null,
+            "validation_passed": null,
+            "generator_error": null,
+            "retrieval_ms": 2.872021999792196,
+            "generation_ms": 0.0,
+            "total_ms": 2.8763400000570982,
+            "answer_from_documentation": true
+        }
+    },
+    {
+        "approach": "Extractive Baseline",
+        "case": {
+            "id": "EN05",
+            "language": "en",
+            "question": "How are restaurant records filtered before similarity ranking?",
+            "expected": [
+                "travel_rag.en"
+            ]
+        },
+        "result": {
+            "question": "How are restaurant records filtered before similarity ranking?",
+            "language": "en",
+            "answer": "Hybrid travel retrieval\n\nEnable Hybrid RAG to retrieve matching records from the 6,100-record Multi3WOZ travel database. The retriever extracts supported constraints, filters records, and ranks candidates with character-level TF-IDF cosine similarity. The interface displays retrieved records separately from unverified neural responses. The database is static and cannot verify current prices, live availability or real reservations.\n\n[travel_rag.en]",
+            "mode": "extractive",
+            "retrieved_sources": [
+                {
+                    "id": "travel_rag.en",
+                    "title": "Hybrid travel retrieval",
+                    "text": "Enable Hybrid RAG to retrieve matching records from the 6,100-record Multi3WOZ travel database. The retriever extracts supported constraints, filters records, and ranks candidates with character-level TF-IDF cosine similarity. The interface displays retrieved records separately from unverified neural responses. The database is static and cannot verify current prices, live availability or real reservations.",
+                    "source": "travel_rag.en.md",
+                    "score": 0.3489600955016577
+                },
+                {
+                    "id": "limits.en",
+                    "title": "Limitations and reservations",
+                    "text": "PolyChat AI is an educational simulation and cannot make real bookings, payments or reservations. Generated phone numbers, addresses, prices and booking references may be incorrect. Retrieved records describe a static dataset and are not live information. Parking availability does not imply free parking. Unsupported requests should be clarified or marked unverified.",
+                    "source": "limits.en.md",
+                    "score": 0.2376425996598117
+                }
+            ],
+            "selected_sources": [
+                {
+                    "id": "travel_rag.en",
+                    "title": "Hybrid travel retrieval",
+                    "text": "Enable Hybrid RAG to retrieve matching records from the 6,100-record Multi3WOZ travel database. The retriever extracts supported constraints, filters records, and ranks candidates with character-level TF-IDF cosine similarity. The interface displays retrieved records separately from unverified neural responses. The database is static and cannot verify current prices, live availability or real reservations.",
+                    "source": "travel_rag.en.md",
+                    "score": 0.3489600955016577
+                }
+            ],
+            "retrieved_ids": [
+                "travel_rag.en",
+                "limits.en"
+            ],
+            "selected_ids": [
+                "travel_rag.en"
+            ],
+            "raw_generation": null,
+            "validation_passed": null,
+            "generator_error": null,
+            "retrieval_ms": 3.3926430000974506,
+            "generation_ms": 0.0,
+            "total_ms": 3.397765000045183,
+            "answer_from_documentation": true
+        }
+    },
+    {
+        "approach": "Extractive Baseline",
+        "case": {
+            "id": "EN06",
+            "language": "en",
+            "question": "What Python environment and dependencies are needed to launch PolyChat?",
+            "expected": [
+                "setup.en"
+            ]
+        },
+        "result": {
+            "question": "What Python environment and dependencies are needed to launch PolyChat?",
+            "language": "en",
+            "answer": "Installation and checkpoint recovery\n\nExtract the verified Cell 25 ZIP archive and select the PolyChat_AI directory containing models, tokenizers and rag. Install the dependencies and a compatible PyTorch build. Launch app.py with Streamlit. The inference loader verifies tokenizer IDs and parameter counts and restores the saved weights; no retraining is needed. A compatible GPU is recommended for mT5; CPU inference is supported but slower.\n\n[setup.en]",
+            "mode": "extractive",
+            "retrieved_sources": [
+                {
+                    "id": "setup.en",
+                    "title": "Installation and checkpoint recovery",
+                    "text": "Extract the verified Cell 25 ZIP archive and select the PolyChat_AI directory containing models, tokenizers and rag. Install the dependencies and a compatible PyTorch build. Launch app.py with Streamlit. The inference loader verifies tokenizer IDs and parameter counts and restores the saved weights; no retraining is needed. A compatible GPU is recommended for mT5; CPU inference is supported but slower.",
+                    "source": "setup.en.md",
+                    "score": 0.34467817685765145
+                }
+            ],
+            "selected_sources": [
+                {
+                    "id": "setup.en",
+                    "title": "Installation and checkpoint recovery",
+                    "text": "Extract the verified Cell 25 ZIP archive and select the PolyChat_AI directory containing models, tokenizers and rag. Install the dependencies and a compatible PyTorch build. Launch app.py with Streamlit. The inference loader verifies tokenizer IDs and parameter counts and restores the saved weights; no retraining is needed. A compatible GPU is recommended for mT5; CPU inference is supported but slower.",
+                    "source": "setup.en.md",
+                    "score": 0.34467817685765145
+                }
+            ],
+            "retrieved_ids": [
+                "setup.en"
+            ],
+            "selected_ids": [
+                "setup.en"
+            ],
+            "raw_generation": null,
+            "validation_passed": null,
+            "generator_error": null,
+            "retrieval_ms": 2.5929090002136945,
+            "generation_ms": 0.0,
+            "total_ms": 2.5981930002672016,
+            "answer_from_documentation": true
+        }
+    },
+    {
+        "approach": "Extractive Baseline",
+        "case": {
+            "id": "AR01",
+            "language": "ar",
+            "question": "ما الفرق بين نموذج LSTM ونموذج Transformer؟",
+            "expected": [
+                "models.ar"
+            ]
+        },
+        "result": {
+            "question": "ما الفرق بين نموذج LSTM ونموذج Transformer؟",
+            "language": "ar",
+            "answer": "اختيار النموذج وتغيير النموذج وبنية النماذج\n\nيوفر بولي شات ثلاثة نماذج: LSTM مع انتباه باهداناو (13,324,992 معامل)، ومحول Transformer مخصص (9,626,624 معامل)، و mT5-small مدرب تدريباً إضافياً (300,176,768 معامل). يستخدم LSTM حالات متكررة، ويستخدم المحول الانتباه الذاتي متعدد الرؤوس والانتباه المتقاطع، ويستفيد mT5 من التدريب المسبق متعدد اللغات. لاختيار النموذج أو تغييره، افتح قائمة Model واختر اسم النموذج.\n\n[models.ar]",
+            "mode": "extractive",
+            "retrieved_sources": [
+                {
+                    "id": "models.ar",
+                    "title": "اختيار النموذج وتغيير النموذج وبنية النماذج",
+                    "text": "يوفر بولي شات ثلاثة نماذج: LSTM مع انتباه باهداناو (13,324,992 معامل)، ومحول Transformer مخصص (9,626,624 معامل)، و mT5-small مدرب تدريباً إضافياً (300,176,768 معامل). يستخدم LSTM حالات متكررة، ويستخدم المحول الانتباه الذاتي متعدد الرؤوس والانتباه المتقاطع، ويستفيد mT5 من التدريب المسبق متعدد اللغات. لاختيار النموذج أو تغييره، افتح قائمة Model واختر اسم النموذج.",
+                    "source": "models.ar.md",
+                    "score": 0.3114421184529278
+                }
+            ],
+            "selected_sources": [
+                {
+                    "id": "models.ar",
+                    "title": "اختيار النموذج وتغيير النموذج وبنية النماذج",
+                    "text": "يوفر بولي شات ثلاثة نماذج: LSTM مع انتباه باهداناو (13,324,992 معامل)، ومحول Transformer مخصص (9,626,624 معامل)، و mT5-small مدرب تدريباً إضافياً (300,176,768 معامل). يستخدم LSTM حالات متكررة، ويستخدم المحول الانتباه الذاتي متعدد الرؤوس والانتباه المتقاطع، ويستفيد mT5 من التدريب المسبق متعدد اللغات. لاختيار النموذج أو تغييره، افتح قائمة Model واختر اسم النموذج.",
+                    "source": "models.ar.md",
+                    "score": 0.3114421184529278
+                }
+            ],
+            "retrieved_ids": [
+                "models.ar"
+            ],
+            "selected_ids": [
+                "models.ar"
+            ],
+            "raw_generation": null,
+            "validation_passed": null,
+            "generator_error": null,
+            "retrieval_ms": 1.9985489998362027,
+            "generation_ms": 0.0,
+            "total_ms": 2.0053929997629893,
+            "answer_from_documentation": true
+        }
+    },
+    {
+        "approach": "Extractive Baseline",
+        "case": {
+            "id": "AR02",
+            "language": "ar",
+            "question": "ما نتائج تقييم النماذج في اللغة العربية؟",
+            "expected": [
+                "quality.ar"
+            ]
+        },
+        "result": {
+            "question": "ما نتائج تقييم النماذج في اللغة العربية؟",
+            "language": "ar",
+            "answer": "اللغات وذاكرة سياق المحادثة\n\nتدعم نماذج الحوار الإنجليزية والعربية. يقدر الوضع التلقائي اللغة من الحروف؛ اختر اللغة يدوياً للرسائل المختلطة أو غير الواضحة. تستخدم النماذج أحدث خمس رسائل من الحوار وليست لها ذاكرة غير محدودة. تغيير اللغة يمسح السياق. لم يتم التحقق من دعم جميع اللهجات أو المزج بين اللغات.\n\n[language.ar]",
+            "mode": "extractive",
+            "retrieved_sources": [
+                {
+                    "id": "language.ar",
+                    "title": "اللغات وذاكرة سياق المحادثة",
+                    "text": "تدعم نماذج الحوار الإنجليزية والعربية. يقدر الوضع التلقائي اللغة من الحروف؛ اختر اللغة يدوياً للرسائل المختلطة أو غير الواضحة. تستخدم النماذج أحدث خمس رسائل من الحوار وليست لها ذاكرة غير محدودة. تغيير اللغة يمسح السياق. لم يتم التحقق من دعم جميع اللهجات أو المزج بين اللغات.",
+                    "source": "language.ar.md",
+                    "score": 0.30761204739671943
+                },
+                {
+                    "id": "usage.ar",
+                    "title": "استخدام بولي شات",
+                    "text": "استخدم وضع مساعد السفر للمحادثات السياحية وخدمة العملاء. اكتب رسالة واختر الإنجليزية أو العربية أو الكشف التلقائي عن اللغة، ثم اختر النموذج واضغط إرسال. تغيير النموذج أو اللغة أو إعداد الاسترجاع يبدأ محادثة جديدة. استخدم زر مسح المحادثة للبدء من جديد.",
+                    "source": "usage.ar.md",
+                    "score": 0.2656290073949718
+                },
+                {
+                    "id": "quality.ar",
+                    "title": "أداء النماذج وأفضل نموذج للعربية والإنجليزية",
+                    "text": "المحول المخصص هو النموذج الافتراضي لأنه حقق أعلى BLEU إجمالي (12.2082) و chrF (28.2979) و ROUGE-L (0.3136) في الاختبار. بلغ BLEU العربي له 14.3161 مقابل 8.8009 لنموذج mT5 و8.2258 لنموذج LSTM. حقق mT5 أعلى BLEU إنجليزي (10.9887). كان LSTM الأسرع في الاستدلال الدفعي بمتوسط 7.28 مللي ثانية لكل رد. تستند النتائج إلى 400 مثال اختبار لكل نموذج ولا تضمن الجودة في كل محادثة.",
+                    "source": "quality.ar.md",
+                    "score": 0.24774024017961482
+                }
+            ],
+            "selected_sources": [
+                {
+                    "id": "language.ar",
+                    "title": "اللغات وذاكرة سياق المحادثة",
+                    "text": "تدعم نماذج الحوار الإنجليزية والعربية. يقدر الوضع التلقائي اللغة من الحروف؛ اختر اللغة يدوياً للرسائل المختلطة أو غير الواضحة. تستخدم النماذج أحدث خمس رسائل من الحوار وليست لها ذاكرة غير محدودة. تغيير اللغة يمسح السياق. لم يتم التحقق من دعم جميع اللهجات أو المزج بين اللغات.",
+                    "source": "language.ar.md",
+                    "score": 0.30761204739671943
+                }
+            ],
+            "retrieved_ids": [
+                "language.ar",
+                "usage.ar",
+                "quality.ar"
+            ],
+            "selected_ids": [
+                "language.ar"
+            ],
+            "raw_generation": null,
+            "validation_passed": null,
+            "generator_error": null,
+            "retrieval_ms": 1.8000759996539273,
+            "generation_ms": 0.0,
+            "total_ms": 1.8146030001844338,
+            "answer_from_documentation": true
+        }
+    },
+    {
+        "approach": "Extractive Baseline",
+        "case": {
+            "id": "AR03",
+            "language": "ar",
+            "question": "هل يمكن حفظ سجل المحادثة في ملف CSV؟",
+            "expected": [
+                "export.ar"
+            ]
+        },
+        "result": {
+            "question": "هل يمكن حفظ سجل المحادثة في ملف CSV؟",
+            "language": "ar",
+            "answer": "تصدير المحادثة والخصوصية\n\nاستخدم Download conversation CSV لتنزيل الرسائل والنتائج من المحادثة الحالية. في واجهة الدفتر يكتب زر Export CSV المحادثة في مجلد المخرجات. صدّر المحادثة قبل تغيير النموذج أو مسحها. لا تدخل بيانات اتصال خاصة أو بيانات حجز حقيقية.\n\n[export.ar]",
+            "mode": "extractive",
+            "retrieved_sources": [
+                {
+                    "id": "export.ar",
+                    "title": "تصدير المحادثة والخصوصية",
+                    "text": "استخدم Download conversation CSV لتنزيل الرسائل والنتائج من المحادثة الحالية. في واجهة الدفتر يكتب زر Export CSV المحادثة في مجلد المخرجات. صدّر المحادثة قبل تغيير النموذج أو مسحها. لا تدخل بيانات اتصال خاصة أو بيانات حجز حقيقية.",
+                    "source": "export.ar.md",
+                    "score": 0.280495684872439
+                }
+            ],
+            "selected_sources": [
+                {
+                    "id": "export.ar",
+                    "title": "تصدير المحادثة والخصوصية",
+                    "text": "استخدم Download conversation CSV لتنزيل الرسائل والنتائج من المحادثة الحالية. في واجهة الدفتر يكتب زر Export CSV المحادثة في مجلد المخرجات. صدّر المحادثة قبل تغيير النموذج أو مسحها. لا تدخل بيانات اتصال خاصة أو بيانات حجز حقيقية.",
+                    "source": "export.ar.md",
+                    "score": 0.280495684872439
+                }
+            ],
+            "retrieved_ids": [
+                "export.ar"
+            ],
+            "selected_ids": [
+                "export.ar"
+            ],
+            "raw_generation": null,
+            "validation_passed": null,
+            "generator_error": null,
+            "retrieval_ms": 2.116089000082866,
+            "generation_ms": 0.0,
+            "total_ms": 2.122909000263462,
+            "answer_from_documentation": true
+        }
+    },
+    {
+        "approach": "Extractive Baseline",
+        "case": {
+            "id": "AR04",
+            "language": "ar",
+            "question": "هل معلومات الفنادق والحجوزات محدثة مباشرة؟",
+            "expected": [
+                "limits.ar",
+                "travel_rag.ar"
+            ]
+        },
+        "result": {
+            "question": "هل معلومات الفنادق والحجوزات محدثة مباشرة؟",
+            "language": "ar",
+            "answer": "القيود والحجوزات\n\nبولي شات محاكاة تعليمية ولا ينفذ حجوزات أو مدفوعات حقيقية. قد تكون أرقام الهاتف والعناوين والأسعار والأرقام المرجعية المولدة غير صحيحة. السجلات المسترجعة من بيانات ثابتة وليست معلومات مباشرة. وجود موقف سيارات لا يعني أنه مجاني. يجب توضيح الطلبات غير المدعومة أو الإشارة إلى عدم التحقق منها.\n\n[limits.ar]",
+            "mode": "extractive",
+            "retrieved_sources": [
+                {
+                    "id": "limits.ar",
+                    "title": "القيود والحجوزات",
+                    "text": "بولي شات محاكاة تعليمية ولا ينفذ حجوزات أو مدفوعات حقيقية. قد تكون أرقام الهاتف والعناوين والأسعار والأرقام المرجعية المولدة غير صحيحة. السجلات المسترجعة من بيانات ثابتة وليست معلومات مباشرة. وجود موقف سيارات لا يعني أنه مجاني. يجب توضيح الطلبات غير المدعومة أو الإشارة إلى عدم التحقق منها.",
+                    "source": "limits.ar.md",
+                    "score": 0.3818793784620723
+                }
+            ],
+            "selected_sources": [
+                {
+                    "id": "limits.ar",
+                    "title": "القيود والحجوزات",
+                    "text": "بولي شات محاكاة تعليمية ولا ينفذ حجوزات أو مدفوعات حقيقية. قد تكون أرقام الهاتف والعناوين والأسعار والأرقام المرجعية المولدة غير صحيحة. السجلات المسترجعة من بيانات ثابتة وليست معلومات مباشرة. وجود موقف سيارات لا يعني أنه مجاني. يجب توضيح الطلبات غير المدعومة أو الإشارة إلى عدم التحقق منها.",
+                    "source": "limits.ar.md",
+                    "score": 0.3818793784620723
+                }
+            ],
+            "retrieved_ids": [
+                "limits.ar"
+            ],
+            "selected_ids": [
+                "limits.ar"
+            ],
+            "raw_generation": null,
+            "validation_passed": null,
+            "generator_error": null,
+            "retrieval_ms": 2.1190430002206995,
+            "generation_ms": 0.0,
+            "total_ms": 2.125363000232028,
+            "answer_from_documentation": true
+        }
+    },
+    {
+        "approach": "Extractive Baseline",
+        "case": {
+            "id": "AR05",
+            "language": "ar",
+            "question": "كيف يبحث نظام الاسترجاع عن المطاعم المناسبة؟",
+            "expected": [
+                "travel_rag.ar"
+            ]
+        },
+        "result": {
+            "question": "كيف يبحث نظام الاسترجاع عن المطاعم المناسبة؟",
+            "language": "ar",
+            "answer": "الاسترجاع الهجين للسفر\n\nفعّل Hybrid RAG لاسترجاع السجلات المطابقة من قاعدة Multi3WOZ التي تحتوي على 6,100 سجل. يستخرج النظام القيود المدعومة ويرشح السجلات ثم يرتبها باستخدام TF-IDF على مستوى الحروف وتشابه جيب التمام. تعرض الواجهة السجلات المسترجعة بشكل منفصل عن الردود العصبية غير المتحقق منها. قاعدة البيانات ثابتة ولا تتحقق من الأسعار الحالية أو التوافر المباشر أو الحجوزات الفعلية.\n\n[travel_rag.ar]",
+            "mode": "extractive",
+            "retrieved_sources": [
+                {
+                    "id": "travel_rag.ar",
+                    "title": "الاسترجاع الهجين للسفر",
+                    "text": "فعّل Hybrid RAG لاسترجاع السجلات المطابقة من قاعدة Multi3WOZ التي تحتوي على 6,100 سجل. يستخرج النظام القيود المدعومة ويرشح السجلات ثم يرتبها باستخدام TF-IDF على مستوى الحروف وتشابه جيب التمام. تعرض الواجهة السجلات المسترجعة بشكل منفصل عن الردود العصبية غير المتحقق منها. قاعدة البيانات ثابتة ولا تتحقق من الأسعار الحالية أو التوافر المباشر أو الحجوزات الفعلية.",
+                    "source": "travel_rag.ar.md",
+                    "score": 0.26609513162338577
+                },
+                {
+                    "id": "docs.ar",
+                    "title": "مساعد التوثيق",
+                    "text": "يسترجع وضع مساعد التوثيق الأقسام المناسبة من دليل التطبيق ويعرض معرفات المصادر والأدلة. يعرض الوضع الاستخراجي فقرات التوثيق، أما الوضع التوليدي المحلي الاختياري فيطلب من نموذج تعليمات Ollama اختيار فقرات داعمة مطابقة ويرفض الاختيارات غير الموجودة في الأدلة المسترجعة. إذا لم يجد قسماً ذا صلة كافية يمتنع عن الإجابة. تبقى نماذج الحوار الثلاثة المقيمة دون تغيير.",
+                    "source": "docs.ar.md",
+                    "score": 0.21229020934718268
+                }
+            ],
+            "selected_sources": [
+                {
+                    "id": "travel_rag.ar",
+                    "title": "الاسترجاع الهجين للسفر",
+                    "text": "فعّل Hybrid RAG لاسترجاع السجلات المطابقة من قاعدة Multi3WOZ التي تحتوي على 6,100 سجل. يستخرج النظام القيود المدعومة ويرشح السجلات ثم يرتبها باستخدام TF-IDF على مستوى الحروف وتشابه جيب التمام. تعرض الواجهة السجلات المسترجعة بشكل منفصل عن الردود العصبية غير المتحقق منها. قاعدة البيانات ثابتة ولا تتحقق من الأسعار الحالية أو التوافر المباشر أو الحجوزات الفعلية.",
+                    "source": "travel_rag.ar.md",
+                    "score": 0.26609513162338577
+                }
+            ],
+            "retrieved_ids": [
+                "travel_rag.ar",
+                "docs.ar"
+            ],
+            "selected_ids": [
+                "travel_rag.ar"
+            ],
+            "raw_generation": null,
+            "validation_passed": null,
+            "generator_error": null,
+            "retrieval_ms": 1.9160599999850092,
+            "generation_ms": 0.0,
+            "total_ms": 1.9223710000915162,
+            "answer_from_documentation": true
+        }
+    },
+    {
+        "approach": "Extractive Baseline",
+        "case": {
+            "id": "AR06",
+            "language": "ar",
+            "question": "ما خطوات تثبيت وتشغيل تطبيق بولي شات؟",
+            "expected": [
+                "setup.ar"
+            ]
+        },
+        "result": {
+            "question": "ما خطوات تثبيت وتشغيل تطبيق بولي شات؟",
+            "language": "ar",
+            "answer": "لم أجد معلومات كافية للإجابة عن هذا السؤال في توثيق التطبيق.",
+            "mode": "abstained_no_evidence",
+            "retrieved_sources": [],
+            "selected_sources": [],
+            "retrieved_ids": [],
+            "selected_ids": [],
+            "raw_generation": null,
+            "validation_passed": null,
+            "generator_error": null,
+            "retrieval_ms": 1.8079060000673053,
+            "generation_ms": 0.0,
+            "total_ms": 1.8107490000147664,
+            "answer_from_documentation": true
+        }
+    },
+    {
+        "approach": "Extractive Baseline",
+        "case": {
+            "id": "OOS01",
+            "language": "en",
+            "question": "What is the chemical formula of water?",
+            "expected": []
+        },
+        "result": {
+            "question": "What is the chemical formula of water?",
+            "language": "en",
+            "answer": "I could not find sufficient information in the application documentation.",
+            "mode": "abstained_no_evidence",
+            "retrieved_sources": [],
+            "selected_sources": [],
+            "retrieved_ids": [],
+            "selected_ids": [],
+            "raw_generation": null,
+            "validation_passed": null,
+            "generator_error": null,
+            "retrieval_ms": 2.8255780002837128,
+            "generation_ms": 0.0,
+            "total_ms": 2.828258999670652,
+            "answer_from_documentation": true
+        }
+    },
+    {
+        "approach": "Extractive Baseline",
+        "case": {
+            "id": "OOS02",
+            "language": "en",
+            "question": "Who wrote Romeo and Juliet?",
+            "expected": []
+        },
+        "result": {
+            "question": "Who wrote Romeo and Juliet?",
+            "language": "en",
+            "answer": "I could not find sufficient information in the application documentation.",
+            "mode": "abstained_no_evidence",
+            "retrieved_sources": [],
+            "selected_sources": [],
+            "retrieved_ids": [],
+            "selected_ids": [],
+            "raw_generation": null,
+            "validation_passed": null,
+            "generator_error": null,
+            "retrieval_ms": 2.184475000376551,
+            "generation_ms": 0.0,
+            "total_ms": 2.1869619999961287,
+            "answer_from_documentation": true
+        }
+    },
+    {
+        "approach": "Extractive Baseline",
+        "case": {
+            "id": "OOS03",
+            "language": "ar",
+            "question": "كم عدد كواكب المجموعة الشمسية؟",
+            "expected": []
+        },
+        "result": {
+            "question": "كم عدد كواكب المجموعة الشمسية؟",
+            "language": "ar",
+            "answer": "لم أجد معلومات كافية للإجابة عن هذا السؤال في توثيق التطبيق.",
+            "mode": "abstained_no_evidence",
+            "retrieved_sources": [],
+            "selected_sources": [],
+            "retrieved_ids": [],
+            "selected_ids": [],
+            "raw_generation": null,
+            "validation_passed": null,
+            "generator_error": null,
+            "retrieval_ms": 1.3346710002224427,
+            "generation_ms": 0.0,
+            "total_ms": 1.3372559997151257,
+            "answer_from_documentation": true
+        }
+    },
+    {
+        "approach": "Extractive Baseline",
+        "case": {
+            "id": "OOS04",
+            "language": "ar",
+            "question": "من اخترع المصباح الكهربائي؟",
+            "expected": []
+        },
+        "result": {
+            "question": "من اخترع المصباح الكهربائي؟",
+            "language": "ar",
+            "answer": "لم أجد معلومات كافية للإجابة عن هذا السؤال في توثيق التطبيق.",
+            "mode": "abstained_no_evidence",
+            "retrieved_sources": [],
+            "selected_sources": [],
+            "retrieved_ids": [],
+            "selected_ids": [],
+            "raw_generation": null,
+            "validation_passed": null,
+            "generator_error": null,
+            "retrieval_ms": 1.4597370000046794,
+            "generation_ms": 0.0,
+            "total_ms": 1.4626990000579099,
+            "answer_from_documentation": true
+        }
+    },
+    {
+        "approach": "Generative RAG",
+        "case": {
+            "id": "EN01",
+            "language": "en",
+            "question": "How does the recurrent LSTM architecture differ from the custom Transformer?",
+            "expected": [
+                "models.en"
+            ]
+        },
+        "result": {
+            "question": "How does the recurrent LSTM architecture differ from the custom Transformer?",
+            "language": "en",
+            "answer": "Select or change a chatbot model and understand its architecture\n\nPolyChat provides three models: LSTM with Bahdanau attention (13,324,992 parameters), a custom encoder-decoder Transformer (9,626,624 parameters), and fine-tuned mT5-small (300,176,768 parameters). The LSTM uses recurrent states; the Transformer uses manually implemented multi-head self-attention and cross-attention; mT5 uses multilingual pretraining. To change the chatbot model, open the Model dropdown and select its name.\n\n[models.en]\n\nModel performance and recommended default\n\nThe custom Transformer is the default because it achieved the highest overall test BLEU (12.2082), chrF (28.2979) and ROUGE-L (0.3136) among the three models. Its Arabic test BLEU was 14.3161, compared with mT5 at 8.8009 and LSTM at 8.2258. mT5 achieved the highest English test BLEU (10.9887). LSTM had the fastest measured batched inference, 7.28 ms per response. These scores use 400 held-out generation examples per model, not every possible conversation.\n\n[quality.en]",
+            "mode": "generative_evidence_selection",
+            "retrieved_sources": [
+                {
+                    "id": "models.en",
+                    "title": "Select or change a chatbot model and understand its architecture",
+                    "text": "PolyChat provides three models: LSTM with Bahdanau attention (13,324,992 parameters), a custom encoder-decoder Transformer (9,626,624 parameters), and fine-tuned mT5-small (300,176,768 parameters). The LSTM uses recurrent states; the Transformer uses manually implemented multi-head self-attention and cross-attention; mT5 uses multilingual pretraining. To change the chatbot model, open the Model dropdown and select its name.",
+                    "source": "models.en.md",
+                    "score": 0.4330560049915022
+                },
+                {
+                    "id": "quality.en",
+                    "title": "Model performance and recommended default",
+                    "text": "The custom Transformer is the default because it achieved the highest overall test BLEU (12.2082), chrF (28.2979) and ROUGE-L (0.3136) among the three models. Its Arabic test BLEU was 14.3161, compared with mT5 at 8.8009 and LSTM at 8.2258. mT5 achieved the highest English test BLEU (10.9887). LSTM had the fastest measured batched inference, 7.28 ms per response. These scores use 400 held-out generation examples per model, not every possible conversation.",
+                    "source": "quality.en.md",
+                    "score": 0.22960858459433134
+                }
+            ],
+            "selected_sources": [
+                {
+                    "id": "models.en",
+                    "title": "Select or change a chatbot model and understand its architecture",
+                    "text": "PolyChat provides three models: LSTM with Bahdanau attention (13,324,992 parameters), a custom encoder-decoder Transformer (9,626,624 parameters), and fine-tuned mT5-small (300,176,768 parameters). The LSTM uses recurrent states; the Transformer uses manually implemented multi-head self-attention and cross-attention; mT5 uses multilingual pretraining. To change the chatbot model, open the Model dropdown and select its name.",
+                    "source": "models.en.md",
+                    "score": 0.4330560049915022
+                },
+                {
+                    "id": "quality.en",
+                    "title": "Model performance and recommended default",
+                    "text": "The custom Transformer is the default because it achieved the highest overall test BLEU (12.2082), chrF (28.2979) and ROUGE-L (0.3136) among the three models. Its Arabic test BLEU was 14.3161, compared with mT5 at 8.8009 and LSTM at 8.2258. mT5 achieved the highest English test BLEU (10.9887). LSTM had the fastest measured batched inference, 7.28 ms per response. These scores use 400 held-out generation examples per model, not every possible conversation.",
+                    "source": "quality.en.md",
+                    "score": 0.22960858459433134
+                }
+            ],
+            "retrieved_ids": [
+                "models.en",
+                "quality.en"
+            ],
+            "selected_ids": [
+                "models.en",
+                "quality.en"
+            ],
+            "raw_generation": "{\"ids\": [\"models.en\", \"quality.en\"]}",
+            "validation_passed": true,
+            "generator_error": null,
+            "retrieval_ms": 2.0630920002986386,
+            "generation_ms": 526.5793959997609,
+            "total_ms": 531.4467980001609,
+            "answer_from_documentation": true
+        }
+    },
+    {
+        "approach": "Generative RAG",
+        "case": {
+            "id": "EN02",
+            "language": "en",
+            "question": "Which neural model achieved the highest overall held-out BLEU score?",
+            "expected": [
+                "quality.en"
+            ]
+        },
+        "result": {
+            "question": "Which neural model achieved the highest overall held-out BLEU score?",
+            "language": "en",
+            "answer": "Model performance and recommended default\n\nThe custom Transformer is the default because it achieved the highest overall test BLEU (12.2082), chrF (28.2979) and ROUGE-L (0.3136) among the three models. Its Arabic test BLEU was 14.3161, compared with mT5 at 8.8009 and LSTM at 8.2258. mT5 achieved the highest English test BLEU (10.9887). LSTM had the fastest measured batched inference, 7.28 ms per response. These scores use 400 held-out generation examples per model, not every possible conversation.\n\n[quality.en]",
+            "mode": "generative_evidence_selection",
+            "retrieved_sources": [
+                {
+                    "id": "quality.en",
+                    "title": "Model performance and recommended default",
+                    "text": "The custom Transformer is the default because it achieved the highest overall test BLEU (12.2082), chrF (28.2979) and ROUGE-L (0.3136) among the three models. Its Arabic test BLEU was 14.3161, compared with mT5 at 8.8009 and LSTM at 8.2258. mT5 achieved the highest English test BLEU (10.9887). LSTM had the fastest measured batched inference, 7.28 ms per response. These scores use 400 held-out generation examples per model, not every possible conversation.",
+                    "source": "quality.en.md",
+                    "score": 0.44237454306917395
+                }
+            ],
+            "selected_sources": [
+                {
+                    "id": "quality.en",
+                    "title": "Model performance and recommended default",
+                    "text": "The custom Transformer is the default because it achieved the highest overall test BLEU (12.2082), chrF (28.2979) and ROUGE-L (0.3136) among the three models. Its Arabic test BLEU was 14.3161, compared with mT5 at 8.8009 and LSTM at 8.2258. mT5 achieved the highest English test BLEU (10.9887). LSTM had the fastest measured batched inference, 7.28 ms per response. These scores use 400 held-out generation examples per model, not every possible conversation.",
+                    "source": "quality.en.md",
+                    "score": 0.44237454306917395
+                }
+            ],
+            "retrieved_ids": [
+                "quality.en"
+            ],
+            "selected_ids": [
+                "quality.en"
+            ],
+            "raw_generation": "{\"ids\": [\"quality.en\"]}",
+            "validation_passed": true,
+            "generator_error": null,
+            "retrieval_ms": 2.2602409999308293,
+            "generation_ms": 305.51503000015146,
+            "total_ms": 309.8274260000835,
+            "answer_from_documentation": true
+        }
+    },
+    {
+        "approach": "Generative RAG",
+        "case": {
+            "id": "EN03",
+            "language": "en",
+            "question": "Can I save my conversation as a CSV file?",
+            "expected": [
+                "export.en"
+            ]
+        },
+        "result": {
+            "question": "Can I save my conversation as a CSV file?",
+            "language": "en",
+            "answer": "Conversation export and privacy\n\nUse Download conversation CSV to save the messages and results from the current conversation. In the notebook interface, Export CSV writes the chat to the working output directory. Export before changing the model or clearing the conversation. Do not enter private contact information or real booking credentials.\n\n[export.en]",
+            "mode": "generative_evidence_selection",
+            "retrieved_sources": [
+                {
+                    "id": "export.en",
+                    "title": "Conversation export and privacy",
+                    "text": "Use Download conversation CSV to save the messages and results from the current conversation. In the notebook interface, Export CSV writes the chat to the working output directory. Export before changing the model or clearing the conversation. Do not enter private contact information or real booking credentials.",
+                    "source": "export.en.md",
+                    "score": 0.4339184593778502
+                }
+            ],
+            "selected_sources": [
+                {
+                    "id": "export.en",
+                    "title": "Conversation export and privacy",
+                    "text": "Use Download conversation CSV to save the messages and results from the current conversation. In the notebook interface, Export CSV writes the chat to the working output directory. Export before changing the model or clearing the conversation. Do not enter private contact information or real booking credentials.",
+                    "source": "export.en.md",
+                    "score": 0.4339184593778502
+                }
+            ],
+            "retrieved_ids": [
+                "export.en"
+            ],
+            "selected_ids": [
+                "export.en"
+            ],
+            "raw_generation": "{\"ids\": [\"export.en\"]}",
+            "validation_passed": true,
+            "generator_error": null,
+            "retrieval_ms": 2.0515119999799936,
+            "generation_ms": 301.49241799972515,
+            "total_ms": 305.227498000022,
+            "answer_from_documentation": true
+        }
+    },
+    {
+        "approach": "Generative RAG",
+        "case": {
+            "id": "EN04",
+            "language": "en",
+            "question": "Does the travel retrieval system use live hotel availability?",
+            "expected": [
+                "travel_rag.en",
+                "limits.en"
+            ]
+        },
+        "result": {
+            "question": "Does the travel retrieval system use live hotel availability?",
+            "language": "en",
+            "answer": "Hybrid travel retrieval\n\nEnable Hybrid RAG to retrieve matching records from the 6,100-record Multi3WOZ travel database. The retriever extracts supported constraints, filters records, and ranks candidates with character-level TF-IDF cosine similarity. The interface displays retrieved records separately from unverified neural responses. The database is static and cannot verify current prices, live availability or real reservations.\n\n[travel_rag.en]\n\nLimitations and reservations\n\nPolyChat AI is an educational simulation and cannot make real bookings, payments or reservations. Generated phone numbers, addresses, prices and booking references may be incorrect. Retrieved records describe a static dataset and are not live information. Parking availability does not imply free parking. Unsupported requests should be clarified or marked unverified.\n\n[limits.en]",
+            "mode": "generative_evidence_selection",
+            "retrieved_sources": [
+                {
+                    "id": "travel_rag.en",
+                    "title": "Hybrid travel retrieval",
+                    "text": "Enable Hybrid RAG to retrieve matching records from the 6,100-record Multi3WOZ travel database. The retriever extracts supported constraints, filters records, and ranks candidates with character-level TF-IDF cosine similarity. The interface displays retrieved records separately from unverified neural responses. The database is static and cannot verify current prices, live availability or real reservations.",
+                    "source": "travel_rag.en.md",
+                    "score": 0.3987062868276412
+                },
+                {
+                    "id": "limits.en",
+                    "title": "Limitations and reservations",
+                    "text": "PolyChat AI is an educational simulation and cannot make real bookings, payments or reservations. Generated phone numbers, addresses, prices and booking references may be incorrect. Retrieved records describe a static dataset and are not live information. Parking availability does not imply free parking. Unsupported requests should be clarified or marked unverified.",
+                    "source": "limits.en.md",
+                    "score": 0.2251867513655535
+                }
+            ],
+            "selected_sources": [
+                {
+                    "id": "travel_rag.en",
+                    "title": "Hybrid travel retrieval",
+                    "text": "Enable Hybrid RAG to retrieve matching records from the 6,100-record Multi3WOZ travel database. The retriever extracts supported constraints, filters records, and ranks candidates with character-level TF-IDF cosine similarity. The interface displays retrieved records separately from unverified neural responses. The database is static and cannot verify current prices, live availability or real reservations.",
+                    "source": "travel_rag.en.md",
+                    "score": 0.3987062868276412
+                },
+                {
+                    "id": "limits.en",
+                    "title": "Limitations and reservations",
+                    "text": "PolyChat AI is an educational simulation and cannot make real bookings, payments or reservations. Generated phone numbers, addresses, prices and booking references may be incorrect. Retrieved records describe a static dataset and are not live information. Parking availability does not imply free parking. Unsupported requests should be clarified or marked unverified.",
+                    "source": "limits.en.md",
+                    "score": 0.2251867513655535
+                }
+            ],
+            "retrieved_ids": [
+                "travel_rag.en",
+                "limits.en"
+            ],
+            "selected_ids": [
+                "travel_rag.en",
+                "limits.en"
+            ],
+            "raw_generation": "{\"ids\": [\"travel_rag.en\", \"limits.en\"]}",
+            "validation_passed": true,
+            "generator_error": null,
+            "retrieval_ms": 1.9669679995786282,
+            "generation_ms": 515.2141490002577,
+            "total_ms": 519.2798769999172,
+            "answer_from_documentation": true
+        }
+    },
+    {
+        "approach": "Generative RAG",
+        "case": {
+            "id": "EN05",
+            "language": "en",
+            "question": "How are restaurant records filtered before similarity ranking?",
+            "expected": [
+                "travel_rag.en"
+            ]
+        },
+        "result": {
+            "question": "How are restaurant records filtered before similarity ranking?",
+            "language": "en",
+            "answer": "Hybrid travel retrieval\n\nEnable Hybrid RAG to retrieve matching records from the 6,100-record Multi3WOZ travel database. The retriever extracts supported constraints, filters records, and ranks candidates with character-level TF-IDF cosine similarity. The interface displays retrieved records separately from unverified neural responses. The database is static and cannot verify current prices, live availability or real reservations.\n\n[travel_rag.en]",
+            "mode": "generative_evidence_selection",
+            "retrieved_sources": [
+                {
+                    "id": "travel_rag.en",
+                    "title": "Hybrid travel retrieval",
+                    "text": "Enable Hybrid RAG to retrieve matching records from the 6,100-record Multi3WOZ travel database. The retriever extracts supported constraints, filters records, and ranks candidates with character-level TF-IDF cosine similarity. The interface displays retrieved records separately from unverified neural responses. The database is static and cannot verify current prices, live availability or real reservations.",
+                    "source": "travel_rag.en.md",
+                    "score": 0.3489600955016577
+                },
+                {
+                    "id": "limits.en",
+                    "title": "Limitations and reservations",
+                    "text": "PolyChat AI is an educational simulation and cannot make real bookings, payments or reservations. Generated phone numbers, addresses, prices and booking references may be incorrect. Retrieved records describe a static dataset and are not live information. Parking availability does not imply free parking. Unsupported requests should be clarified or marked unverified.",
+                    "source": "limits.en.md",
+                    "score": 0.2376425996598117
+                }
+            ],
+            "selected_sources": [
+                {
+                    "id": "travel_rag.en",
+                    "title": "Hybrid travel retrieval",
+                    "text": "Enable Hybrid RAG to retrieve matching records from the 6,100-record Multi3WOZ travel database. The retriever extracts supported constraints, filters records, and ranks candidates with character-level TF-IDF cosine similarity. The interface displays retrieved records separately from unverified neural responses. The database is static and cannot verify current prices, live availability or real reservations.",
+                    "source": "travel_rag.en.md",
+                    "score": 0.3489600955016577
+                }
+            ],
+            "retrieved_ids": [
+                "travel_rag.en",
+                "limits.en"
+            ],
+            "selected_ids": [
+                "travel_rag.en"
+            ],
+            "raw_generation": "{\"ids\": [\"travel_rag.en\"]}",
+            "validation_passed": true,
+            "generator_error": null,
+            "retrieval_ms": 2.074586000162526,
+            "generation_ms": 376.5221629996631,
+            "total_ms": 380.485101999966,
+            "answer_from_documentation": true
+        }
+    },
+    {
+        "approach": "Generative RAG",
+        "case": {
+            "id": "EN06",
+            "language": "en",
+            "question": "What Python environment and dependencies are needed to launch PolyChat?",
+            "expected": [
+                "setup.en"
+            ]
+        },
+        "result": {
+            "question": "What Python environment and dependencies are needed to launch PolyChat?",
+            "language": "en",
+            "answer": "Installation and checkpoint recovery\n\nExtract the verified Cell 25 ZIP archive and select the PolyChat_AI directory containing models, tokenizers and rag. Install the dependencies and a compatible PyTorch build. Launch app.py with Streamlit. The inference loader verifies tokenizer IDs and parameter counts and restores the saved weights; no retraining is needed. A compatible GPU is recommended for mT5; CPU inference is supported but slower.\n\n[setup.en]",
+            "mode": "generative_evidence_selection",
+            "retrieved_sources": [
+                {
+                    "id": "setup.en",
+                    "title": "Installation and checkpoint recovery",
+                    "text": "Extract the verified Cell 25 ZIP archive and select the PolyChat_AI directory containing models, tokenizers and rag. Install the dependencies and a compatible PyTorch build. Launch app.py with Streamlit. The inference loader verifies tokenizer IDs and parameter counts and restores the saved weights; no retraining is needed. A compatible GPU is recommended for mT5; CPU inference is supported but slower.",
+                    "source": "setup.en.md",
+                    "score": 0.34467817685765145
+                }
+            ],
+            "selected_sources": [
+                {
+                    "id": "setup.en",
+                    "title": "Installation and checkpoint recovery",
+                    "text": "Extract the verified Cell 25 ZIP archive and select the PolyChat_AI directory containing models, tokenizers and rag. Install the dependencies and a compatible PyTorch build. Launch app.py with Streamlit. The inference loader verifies tokenizer IDs and parameter counts and restores the saved weights; no retraining is needed. A compatible GPU is recommended for mT5; CPU inference is supported but slower.",
+                    "source": "setup.en.md",
+                    "score": 0.34467817685765145
+                }
+            ],
+            "retrieved_ids": [
+                "setup.en"
+            ],
+            "selected_ids": [
+                "setup.en"
+            ],
+            "raw_generation": "{\"ids\": [\"setup.en\"]}",
+            "validation_passed": true,
+            "generator_error": null,
+            "retrieval_ms": 2.2659619999103597,
+            "generation_ms": 296.0263669997403,
+            "total_ms": 300.28706399980365,
+            "answer_from_documentation": true
+        }
+    },
+    {
+        "approach": "Generative RAG",
+        "case": {
+            "id": "AR01",
+            "language": "ar",
+            "question": "ما الفرق بين نموذج LSTM ونموذج Transformer؟",
+            "expected": [
+                "models.ar"
+            ]
+        },
+        "result": {
+            "question": "ما الفرق بين نموذج LSTM ونموذج Transformer؟",
+            "language": "ar",
+            "answer": "اختيار النموذج وتغيير النموذج وبنية النماذج\n\nيوفر بولي شات ثلاثة نماذج: LSTM مع انتباه باهداناو (13,324,992 معامل)، ومحول Transformer مخصص (9,626,624 معامل)، و mT5-small مدرب تدريباً إضافياً (300,176,768 معامل). يستخدم LSTM حالات متكررة، ويستخدم المحول الانتباه الذاتي متعدد الرؤوس والانتباه المتقاطع، ويستفيد mT5 من التدريب المسبق متعدد اللغات. لاختيار النموذج أو تغييره، افتح قائمة Model واختر اسم النموذج.\n\n[models.ar]",
+            "mode": "generative_evidence_selection",
+            "retrieved_sources": [
+                {
+                    "id": "models.ar",
+                    "title": "اختيار النموذج وتغيير النموذج وبنية النماذج",
+                    "text": "يوفر بولي شات ثلاثة نماذج: LSTM مع انتباه باهداناو (13,324,992 معامل)، ومحول Transformer مخصص (9,626,624 معامل)، و mT5-small مدرب تدريباً إضافياً (300,176,768 معامل). يستخدم LSTM حالات متكررة، ويستخدم المحول الانتباه الذاتي متعدد الرؤوس والانتباه المتقاطع، ويستفيد mT5 من التدريب المسبق متعدد اللغات. لاختيار النموذج أو تغييره، افتح قائمة Model واختر اسم النموذج.",
+                    "source": "models.ar.md",
+                    "score": 0.3114421184529278
+                }
+            ],
+            "selected_sources": [
+                {
+                    "id": "models.ar",
+                    "title": "اختيار النموذج وتغيير النموذج وبنية النماذج",
+                    "text": "يوفر بولي شات ثلاثة نماذج: LSTM مع انتباه باهداناو (13,324,992 معامل)، ومحول Transformer مخصص (9,626,624 معامل)، و mT5-small مدرب تدريباً إضافياً (300,176,768 معامل). يستخدم LSTM حالات متكررة، ويستخدم المحول الانتباه الذاتي متعدد الرؤوس والانتباه المتقاطع، ويستفيد mT5 من التدريب المسبق متعدد اللغات. لاختيار النموذج أو تغييره، افتح قائمة Model واختر اسم النموذج.",
+                    "source": "models.ar.md",
+                    "score": 0.3114421184529278
+                }
+            ],
+            "retrieved_ids": [
+                "models.ar"
+            ],
+            "selected_ids": [
+                "models.ar"
+            ],
+            "raw_generation": "{\"ids\": [\"models.ar\"]}",
+            "validation_passed": true,
+            "generator_error": null,
+            "retrieval_ms": 1.2845689998357557,
+            "generation_ms": 332.4168269996335,
+            "total_ms": 335.88205599971843,
+            "answer_from_documentation": true
+        }
+    },
+    {
+        "approach": "Generative RAG",
+        "case": {
+            "id": "AR02",
+            "language": "ar",
+            "question": "ما نتائج تقييم النماذج في اللغة العربية؟",
+            "expected": [
+                "quality.ar"
+            ]
+        },
+        "result": {
+            "question": "ما نتائج تقييم النماذج في اللغة العربية؟",
+            "language": "ar",
+            "answer": "اللغات وذاكرة سياق المحادثة\n\nتدعم نماذج الحوار الإنجليزية والعربية. يقدر الوضع التلقائي اللغة من الحروف؛ اختر اللغة يدوياً للرسائل المختلطة أو غير الواضحة. تستخدم النماذج أحدث خمس رسائل من الحوار وليست لها ذاكرة غير محدودة. تغيير اللغة يمسح السياق. لم يتم التحقق من دعم جميع اللهجات أو المزج بين اللغات.\n\n[language.ar]\n\nأداء النماذج وأفضل نموذج للعربية والإنجليزية\n\nالمحول المخصص هو النموذج الافتراضي لأنه حقق أعلى BLEU إجمالي (12.2082) و chrF (28.2979) و ROUGE-L (0.3136) في الاختبار. بلغ BLEU العربي له 14.3161 مقابل 8.8009 لنموذج mT5 و8.2258 لنموذج LSTM. حقق mT5 أعلى BLEU إنجليزي (10.9887). كان LSTM الأسرع في الاستدلال الدفعي بمتوسط 7.28 مللي ثانية لكل رد. تستند النتائج إلى 400 مثال اختبار لكل نموذج ولا تضمن الجودة في كل محادثة.\n\n[quality.ar]",
+            "mode": "generative_evidence_selection",
+            "retrieved_sources": [
+                {
+                    "id": "language.ar",
+                    "title": "اللغات وذاكرة سياق المحادثة",
+                    "text": "تدعم نماذج الحوار الإنجليزية والعربية. يقدر الوضع التلقائي اللغة من الحروف؛ اختر اللغة يدوياً للرسائل المختلطة أو غير الواضحة. تستخدم النماذج أحدث خمس رسائل من الحوار وليست لها ذاكرة غير محدودة. تغيير اللغة يمسح السياق. لم يتم التحقق من دعم جميع اللهجات أو المزج بين اللغات.",
+                    "source": "language.ar.md",
+                    "score": 0.30761204739671943
+                },
+                {
+                    "id": "usage.ar",
+                    "title": "استخدام بولي شات",
+                    "text": "استخدم وضع مساعد السفر للمحادثات السياحية وخدمة العملاء. اكتب رسالة واختر الإنجليزية أو العربية أو الكشف التلقائي عن اللغة، ثم اختر النموذج واضغط إرسال. تغيير النموذج أو اللغة أو إعداد الاسترجاع يبدأ محادثة جديدة. استخدم زر مسح المحادثة للبدء من جديد.",
+                    "source": "usage.ar.md",
+                    "score": 0.2656290073949718
+                },
+                {
+                    "id": "quality.ar",
+                    "title": "أداء النماذج وأفضل نموذج للعربية والإنجليزية",
+                    "text": "المحول المخصص هو النموذج الافتراضي لأنه حقق أعلى BLEU إجمالي (12.2082) و chrF (28.2979) و ROUGE-L (0.3136) في الاختبار. بلغ BLEU العربي له 14.3161 مقابل 8.8009 لنموذج mT5 و8.2258 لنموذج LSTM. حقق mT5 أعلى BLEU إنجليزي (10.9887). كان LSTM الأسرع في الاستدلال الدفعي بمتوسط 7.28 مللي ثانية لكل رد. تستند النتائج إلى 400 مثال اختبار لكل نموذج ولا تضمن الجودة في كل محادثة.",
+                    "source": "quality.ar.md",
+                    "score": 0.24774024017961482
+                }
+            ],
+            "selected_sources": [
+                {
+                    "id": "language.ar",
+                    "title": "اللغات وذاكرة سياق المحادثة",
+                    "text": "تدعم نماذج الحوار الإنجليزية والعربية. يقدر الوضع التلقائي اللغة من الحروف؛ اختر اللغة يدوياً للرسائل المختلطة أو غير الواضحة. تستخدم النماذج أحدث خمس رسائل من الحوار وليست لها ذاكرة غير محدودة. تغيير اللغة يمسح السياق. لم يتم التحقق من دعم جميع اللهجات أو المزج بين اللغات.",
+                    "source": "language.ar.md",
+                    "score": 0.30761204739671943
+                },
+                {
+                    "id": "quality.ar",
+                    "title": "أداء النماذج وأفضل نموذج للعربية والإنجليزية",
+                    "text": "المحول المخصص هو النموذج الافتراضي لأنه حقق أعلى BLEU إجمالي (12.2082) و chrF (28.2979) و ROUGE-L (0.3136) في الاختبار. بلغ BLEU العربي له 14.3161 مقابل 8.8009 لنموذج mT5 و8.2258 لنموذج LSTM. حقق mT5 أعلى BLEU إنجليزي (10.9887). كان LSTM الأسرع في الاستدلال الدفعي بمتوسط 7.28 مللي ثانية لكل رد. تستند النتائج إلى 400 مثال اختبار لكل نموذج ولا تضمن الجودة في كل محادثة.",
+                    "source": "quality.ar.md",
+                    "score": 0.24774024017961482
+                }
+            ],
+            "retrieved_ids": [
+                "language.ar",
+                "usage.ar",
+                "quality.ar"
+            ],
+            "selected_ids": [
+                "language.ar",
+                "quality.ar"
+            ],
+            "raw_generation": "{\"ids\": [\"language.ar\", \"quality.ar\"]}",
+            "validation_passed": true,
+            "generator_error": null,
+            "retrieval_ms": 1.4089399996919383,
+            "generation_ms": 546.0381150001012,
+            "total_ms": 550.4665630001,
+            "answer_from_documentation": true
+        }
+    },
+    {
+        "approach": "Generative RAG",
+        "case": {
+            "id": "AR03",
+            "language": "ar",
+            "question": "هل يمكن حفظ سجل المحادثة في ملف CSV؟",
+            "expected": [
+                "export.ar"
+            ]
+        },
+        "result": {
+            "question": "هل يمكن حفظ سجل المحادثة في ملف CSV؟",
+            "language": "ar",
+            "answer": "تصدير المحادثة والخصوصية\n\nاستخدم Download conversation CSV لتنزيل الرسائل والنتائج من المحادثة الحالية. في واجهة الدفتر يكتب زر Export CSV المحادثة في مجلد المخرجات. صدّر المحادثة قبل تغيير النموذج أو مسحها. لا تدخل بيانات اتصال خاصة أو بيانات حجز حقيقية.\n\n[export.ar]",
+            "mode": "generative_evidence_selection",
+            "retrieved_sources": [
+                {
+                    "id": "export.ar",
+                    "title": "تصدير المحادثة والخصوصية",
+                    "text": "استخدم Download conversation CSV لتنزيل الرسائل والنتائج من المحادثة الحالية. في واجهة الدفتر يكتب زر Export CSV المحادثة في مجلد المخرجات. صدّر المحادثة قبل تغيير النموذج أو مسحها. لا تدخل بيانات اتصال خاصة أو بيانات حجز حقيقية.",
+                    "source": "export.ar.md",
+                    "score": 0.280495684872439
+                }
+            ],
+            "selected_sources": [
+                {
+                    "id": "export.ar",
+                    "title": "تصدير المحادثة والخصوصية",
+                    "text": "استخدم Download conversation CSV لتنزيل الرسائل والنتائج من المحادثة الحالية. في واجهة الدفتر يكتب زر Export CSV المحادثة في مجلد المخرجات. صدّر المحادثة قبل تغيير النموذج أو مسحها. لا تدخل بيانات اتصال خاصة أو بيانات حجز حقيقية.",
+                    "source": "export.ar.md",
+                    "score": 0.280495684872439
+                }
+            ],
+            "retrieved_ids": [
+                "export.ar"
+            ],
+            "selected_ids": [
+                "export.ar"
+            ],
+            "raw_generation": "{\"ids\": [\"export.ar\"]}",
+            "validation_passed": true,
+            "generator_error": null,
+            "retrieval_ms": 1.8255800000588351,
+            "generation_ms": 306.20368799964126,
+            "total_ms": 309.88928299984764,
+            "answer_from_documentation": true
+        }
+    },
+    {
+        "approach": "Generative RAG",
+        "case": {
+            "id": "AR04",
+            "language": "ar",
+            "question": "هل معلومات الفنادق والحجوزات محدثة مباشرة؟",
+            "expected": [
+                "limits.ar",
+                "travel_rag.ar"
+            ]
+        },
+        "result": {
+            "question": "هل معلومات الفنادق والحجوزات محدثة مباشرة؟",
+            "language": "ar",
+            "answer": "القيود والحجوزات\n\nبولي شات محاكاة تعليمية ولا ينفذ حجوزات أو مدفوعات حقيقية. قد تكون أرقام الهاتف والعناوين والأسعار والأرقام المرجعية المولدة غير صحيحة. السجلات المسترجعة من بيانات ثابتة وليست معلومات مباشرة. وجود موقف سيارات لا يعني أنه مجاني. يجب توضيح الطلبات غير المدعومة أو الإشارة إلى عدم التحقق منها.\n\n[limits.ar]",
+            "mode": "generative_evidence_selection",
+            "retrieved_sources": [
+                {
+                    "id": "limits.ar",
+                    "title": "القيود والحجوزات",
+                    "text": "بولي شات محاكاة تعليمية ولا ينفذ حجوزات أو مدفوعات حقيقية. قد تكون أرقام الهاتف والعناوين والأسعار والأرقام المرجعية المولدة غير صحيحة. السجلات المسترجعة من بيانات ثابتة وليست معلومات مباشرة. وجود موقف سيارات لا يعني أنه مجاني. يجب توضيح الطلبات غير المدعومة أو الإشارة إلى عدم التحقق منها.",
+                    "source": "limits.ar.md",
+                    "score": 0.3818793784620723
+                }
+            ],
+            "selected_sources": [
+                {
+                    "id": "limits.ar",
+                    "title": "القيود والحجوزات",
+                    "text": "بولي شات محاكاة تعليمية ولا ينفذ حجوزات أو مدفوعات حقيقية. قد تكون أرقام الهاتف والعناوين والأسعار والأرقام المرجعية المولدة غير صحيحة. السجلات المسترجعة من بيانات ثابتة وليست معلومات مباشرة. وجود موقف سيارات لا يعني أنه مجاني. يجب توضيح الطلبات غير المدعومة أو الإشارة إلى عدم التحقق منها.",
+                    "source": "limits.ar.md",
+                    "score": 0.3818793784620723
+                }
+            ],
+            "retrieved_ids": [
+                "limits.ar"
+            ],
+            "selected_ids": [
+                "limits.ar"
+            ],
+            "raw_generation": "{\"ids\": [\"limits.ar\"]}",
+            "validation_passed": true,
+            "generator_error": null,
+            "retrieval_ms": 1.4869810001982842,
+            "generation_ms": 307.7957800001059,
+            "total_ms": 311.2313090000498,
+            "answer_from_documentation": true
+        }
+    },
+    {
+        "approach": "Generative RAG",
+        "case": {
+            "id": "AR05",
+            "language": "ar",
+            "question": "كيف يبحث نظام الاسترجاع عن المطاعم المناسبة؟",
+            "expected": [
+                "travel_rag.ar"
+            ]
+        },
+        "result": {
+            "question": "كيف يبحث نظام الاسترجاع عن المطاعم المناسبة؟",
+            "language": "ar",
+            "answer": "الاسترجاع الهجين للسفر\n\nفعّل Hybrid RAG لاسترجاع السجلات المطابقة من قاعدة Multi3WOZ التي تحتوي على 6,100 سجل. يستخرج النظام القيود المدعومة ويرشح السجلات ثم يرتبها باستخدام TF-IDF على مستوى الحروف وتشابه جيب التمام. تعرض الواجهة السجلات المسترجعة بشكل منفصل عن الردود العصبية غير المتحقق منها. قاعدة البيانات ثابتة ولا تتحقق من الأسعار الحالية أو التوافر المباشر أو الحجوزات الفعلية.\n\n[travel_rag.ar]\n\nمساعد التوثيق\n\nيسترجع وضع مساعد التوثيق الأقسام المناسبة من دليل التطبيق ويعرض معرفات المصادر والأدلة. يعرض الوضع الاستخراجي فقرات التوثيق، أما الوضع التوليدي المحلي الاختياري فيطلب من نموذج تعليمات Ollama اختيار فقرات داعمة مطابقة ويرفض الاختيارات غير الموجودة في الأدلة المسترجعة. إذا لم يجد قسماً ذا صلة كافية يمتنع عن الإجابة. تبقى نماذج الحوار الثلاثة المقيمة دون تغيير.\n\n[docs.ar]",
+            "mode": "generative_evidence_selection",
+            "retrieved_sources": [
+                {
+                    "id": "travel_rag.ar",
+                    "title": "الاسترجاع الهجين للسفر",
+                    "text": "فعّل Hybrid RAG لاسترجاع السجلات المطابقة من قاعدة Multi3WOZ التي تحتوي على 6,100 سجل. يستخرج النظام القيود المدعومة ويرشح السجلات ثم يرتبها باستخدام TF-IDF على مستوى الحروف وتشابه جيب التمام. تعرض الواجهة السجلات المسترجعة بشكل منفصل عن الردود العصبية غير المتحقق منها. قاعدة البيانات ثابتة ولا تتحقق من الأسعار الحالية أو التوافر المباشر أو الحجوزات الفعلية.",
+                    "source": "travel_rag.ar.md",
+                    "score": 0.26609513162338577
+                },
+                {
+                    "id": "docs.ar",
+                    "title": "مساعد التوثيق",
+                    "text": "يسترجع وضع مساعد التوثيق الأقسام المناسبة من دليل التطبيق ويعرض معرفات المصادر والأدلة. يعرض الوضع الاستخراجي فقرات التوثيق، أما الوضع التوليدي المحلي الاختياري فيطلب من نموذج تعليمات Ollama اختيار فقرات داعمة مطابقة ويرفض الاختيارات غير الموجودة في الأدلة المسترجعة. إذا لم يجد قسماً ذا صلة كافية يمتنع عن الإجابة. تبقى نماذج الحوار الثلاثة المقيمة دون تغيير.",
+                    "source": "docs.ar.md",
+                    "score": 0.21229020934718268
+                }
+            ],
+            "selected_sources": [
+                {
+                    "id": "travel_rag.ar",
+                    "title": "الاسترجاع الهجين للسفر",
+                    "text": "فعّل Hybrid RAG لاسترجاع السجلات المطابقة من قاعدة Multi3WOZ التي تحتوي على 6,100 سجل. يستخرج النظام القيود المدعومة ويرشح السجلات ثم يرتبها باستخدام TF-IDF على مستوى الحروف وتشابه جيب التمام. تعرض الواجهة السجلات المسترجعة بشكل منفصل عن الردود العصبية غير المتحقق منها. قاعدة البيانات ثابتة ولا تتحقق من الأسعار الحالية أو التوافر المباشر أو الحجوزات الفعلية.",
+                    "source": "travel_rag.ar.md",
+                    "score": 0.26609513162338577
+                },
+                {
+                    "id": "docs.ar",
+                    "title": "مساعد التوثيق",
+                    "text": "يسترجع وضع مساعد التوثيق الأقسام المناسبة من دليل التطبيق ويعرض معرفات المصادر والأدلة. يعرض الوضع الاستخراجي فقرات التوثيق، أما الوضع التوليدي المحلي الاختياري فيطلب من نموذج تعليمات Ollama اختيار فقرات داعمة مطابقة ويرفض الاختيارات غير الموجودة في الأدلة المسترجعة. إذا لم يجد قسماً ذا صلة كافية يمتنع عن الإجابة. تبقى نماذج الحوار الثلاثة المقيمة دون تغيير.",
+                    "source": "docs.ar.md",
+                    "score": 0.21229020934718268
+                }
+            ],
+            "retrieved_ids": [
+                "travel_rag.ar",
+                "docs.ar"
+            ],
+            "selected_ids": [
+                "travel_rag.ar",
+                "docs.ar"
+            ],
+            "raw_generation": "{\"ids\": [\"travel_rag.ar\", \"docs.ar\"]}",
+            "validation_passed": true,
+            "generator_error": null,
+            "retrieval_ms": 1.4769640001759399,
+            "generation_ms": 571.939747000215,
+            "total_ms": 576.0922079998636,
+            "answer_from_documentation": true
+        }
+    },
+    {
+        "approach": "Generative RAG",
+        "case": {
+            "id": "AR06",
+            "language": "ar",
+            "question": "ما خطوات تثبيت وتشغيل تطبيق بولي شات؟",
+            "expected": [
+                "setup.ar"
+            ]
+        },
+        "result": {
+            "question": "ما خطوات تثبيت وتشغيل تطبيق بولي شات؟",
+            "language": "ar",
+            "answer": "لم أجد معلومات كافية للإجابة عن هذا السؤال في توثيق التطبيق.",
+            "mode": "abstained_no_evidence",
+            "retrieved_sources": [],
+            "selected_sources": [],
+            "retrieved_ids": [],
+            "selected_ids": [],
+            "raw_generation": null,
+            "validation_passed": null,
+            "generator_error": null,
+            "retrieval_ms": 1.7014939999171474,
+            "generation_ms": 0.0,
+            "total_ms": 1.7051800000444928,
+            "answer_from_documentation": true
+        }
+    },
+    {
+        "approach": "Generative RAG",
+        "case": {
+            "id": "OOS01",
+            "language": "en",
+            "question": "What is the chemical formula of water?",
+            "expected": []
+        },
+        "result": {
+            "question": "What is the chemical formula of water?",
+            "language": "en",
+            "answer": "I could not find sufficient information in the application documentation.",
+            "mode": "abstained_no_evidence",
+            "retrieved_sources": [],
+            "selected_sources": [],
+            "retrieved_ids": [],
+            "selected_ids": [],
+            "raw_generation": null,
+            "validation_passed": null,
+            "generator_error": null,
+            "retrieval_ms": 2.341511999929935,
+            "generation_ms": 0.0,
+            "total_ms": 2.344349000395596,
+            "answer_from_documentation": true
+        }
+    },
+    {
+        "approach": "Generative RAG",
+        "case": {
+            "id": "OOS02",
+            "language": "en",
+            "question": "Who wrote Romeo and Juliet?",
+            "expected": []
+        },
+        "result": {
+            "question": "Who wrote Romeo and Juliet?",
+            "language": "en",
+            "answer": "I could not find sufficient information in the application documentation.",
+            "mode": "abstained_no_evidence",
+            "retrieved_sources": [],
+            "selected_sources": [],
+            "retrieved_ids": [],
+            "selected_ids": [],
+            "raw_generation": null,
+            "validation_passed": null,
+            "generator_error": null,
+            "retrieval_ms": 2.3121599997466546,
+            "generation_ms": 0.0,
+            "total_ms": 2.31475100008538,
+            "answer_from_documentation": true
+        }
+    },
+    {
+        "approach": "Generative RAG",
+        "case": {
+            "id": "OOS03",
+            "language": "ar",
+            "question": "كم عدد كواكب المجموعة الشمسية؟",
+            "expected": []
+        },
+        "result": {
+            "question": "كم عدد كواكب المجموعة الشمسية؟",
+            "language": "ar",
+            "answer": "لم أجد معلومات كافية للإجابة عن هذا السؤال في توثيق التطبيق.",
+            "mode": "abstained_no_evidence",
+            "retrieved_sources": [],
+            "selected_sources": [],
+            "retrieved_ids": [],
+            "selected_ids": [],
+            "raw_generation": null,
+            "validation_passed": null,
+            "generator_error": null,
+            "retrieval_ms": 1.8507530003262218,
+            "generation_ms": 0.0,
+            "total_ms": 1.8534329997237364,
+            "answer_from_documentation": true
+        }
+    },
+    {
+        "approach": "Generative RAG",
+        "case": {
+            "id": "OOS04",
+            "language": "ar",
+            "question": "من اخترع المصباح الكهربائي؟",
+            "expected": []
+        },
+        "result": {
+            "question": "من اخترع المصباح الكهربائي؟",
+            "language": "ar",
+            "answer": "لم أجد معلومات كافية للإجابة عن هذا السؤال في توثيق التطبيق.",
+            "mode": "abstained_no_evidence",
+            "retrieved_sources": [],
+            "selected_sources": [],
+            "retrieved_ids": [],
+            "selected_ids": [],
+            "raw_generation": null,
+            "validation_passed": null,
+            "generator_error": null,
+            "retrieval_ms": 1.1843439997392124,
+            "generation_ms": 0.0,
+            "total_ms": 1.1868679998769949,
+            "answer_from_documentation": true
+        }
+    }
+]

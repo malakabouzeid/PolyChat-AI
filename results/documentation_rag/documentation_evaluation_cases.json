@@ -1,0 +1,124 @@
+[
+    {
+        "id": "EN01",
+        "language": "en",
+        "question": "How does the recurrent LSTM architecture differ from the custom Transformer?",
+        "expected": [
+            "models.en"
+        ]
+    },
+    {
+        "id": "EN02",
+        "language": "en",
+        "question": "Which neural model achieved the highest overall held-out BLEU score?",
+        "expected": [
+            "quality.en"
+        ]
+    },
+    {
+        "id": "EN03",
+        "language": "en",
+        "question": "Can I save my conversation as a CSV file?",
+        "expected": [
+            "export.en"
+        ]
+    },
+    {
+        "id": "EN04",
+        "language": "en",
+        "question": "Does the travel retrieval system use live hotel availability?",
+        "expected": [
+            "travel_rag.en",
+            "limits.en"
+        ]
+    },
+    {
+        "id": "EN05",
+        "language": "en",
+        "question": "How are restaurant records filtered before similarity ranking?",
+        "expected": [
+            "travel_rag.en"
+        ]
+    },
+    {
+        "id": "EN06",
+        "language": "en",
+        "question": "What Python environment and dependencies are needed to launch PolyChat?",
+        "expected": [
+            "setup.en"
+        ]
+    },
+    {
+        "id": "AR01",
+        "language": "ar",
+        "question": "ما الفرق بين نموذج LSTM ونموذج Transformer؟",
+        "expected": [
+            "models.ar"
+        ]
+    },
+    {
+        "id": "AR02",
+        "language": "ar",
+        "question": "ما نتائج تقييم النماذج في اللغة العربية؟",
+        "expected": [
+            "quality.ar"
+        ]
+    },
+    {
+        "id": "AR03",
+        "language": "ar",
+        "question": "هل يمكن حفظ سجل المحادثة في ملف CSV؟",
+        "expected": [
+            "export.ar"
+        ]
+    },
+    {
+        "id": "AR04",
+        "language": "ar",
+        "question": "هل معلومات الفنادق والحجوزات محدثة مباشرة؟",
+        "expected": [
+            "limits.ar",
+            "travel_rag.ar"
+        ]
+    },
+    {
+        "id": "AR05",
+        "language": "ar",
+        "question": "كيف يبحث نظام الاسترجاع عن المطاعم المناسبة؟",
+        "expected": [
+            "travel_rag.ar"
+        ]
+    },
+    {
+        "id": "AR06",
+        "language": "ar",
+        "question": "ما خطوات تثبيت وتشغيل تطبيق بولي شات؟",
+        "expected": [
+            "setup.ar"
+        ]
+    },
+    {
+        "id": "OOS01",
+        "language": "en",
+        "question": "What is the chemical formula of water?",
+        "expected": []
+    },
+    {
+        "id": "OOS02",
+        "language": "en",
+        "question": "Who wrote Romeo and Juliet?",
+        "expected": []
+    },
+    {
+        "id": "OOS03",
+        "language": "ar",
+        "question": "كم عدد كواكب المجموعة الشمسية؟",
+        "expected": []
+    },
+    {
+        "id": "OOS04",
+        "language": "ar",
+        "question": "من اخترع المصباح الكهربائي؟",
+        "expected": []
+    }
+]

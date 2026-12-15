@@ -1,0 +1,41 @@
+﻿approach,question_id,language,question,answerable,expected_ids,retrieved_ids,selected_ids,selected_count,relevant_selected,irrelevant_selected,retrieval_hit,source_hit,abstained,passed,provenance_passed,mode,fallback,generator_called,validation_passed,retrieval_ms,generation_ms,total_ms,answer
+Extractive Baseline,AR02,ar,ما نتائج تقييم النماذج في اللغة العربية؟,True,quality.ar,"language.ar, quality.ar, usage.ar",language.ar,1,0,1,True,False,False,False,True,extractive,False,False,,1.8000759996539273,0.0,1.8146030001844338,"اللغات وذاكرة سياق المحادثة
+
+تدعم نماذج الحوار الإنجليزية والعربية. يقدر الوضع التلقائي اللغة من الحروف؛ اختر اللغة يدوياً للرسائل المختلطة أو غير الواضحة. تستخدم النماذج أحدث خمس رسائل من الحوار وليست لها ذاكرة غير محدودة. تغيير اللغة يمسح السياق. لم يتم التحقق من دعم جميع اللهجات أو المزج بين اللغات.
+
+[language.ar]"
+Extractive Baseline,AR06,ar,ما خطوات تثبيت وتشغيل تطبيق بولي شات؟,True,setup.ar,,,0,0,0,False,False,True,False,True,abstained_no_evidence,False,False,,1.8079060000673053,0.0,1.8107490000147664,لم أجد معلومات كافية للإجابة عن هذا السؤال في توثيق التطبيق.
+Generative RAG,EN01,en,How does the recurrent LSTM architecture differ from the custom Transformer?,True,models.en,"models.en, quality.en","models.en, quality.en",2,1,1,True,True,False,False,True,generative_evidence_selection,False,True,True,2.0630920002986386,526.5793959997609,531.4467980001609,"Select or change a chatbot model and understand its architecture
+
+PolyChat provides three models: LSTM with Bahdanau attention (13,324,992 parameters), a custom encoder-decoder Transformer (9,626,624 parameters), and fine-tuned mT5-small (300,176,768 parameters). The LSTM uses recurrent states; the Transformer uses manually implemented multi-head self-attention and cross-attention; mT5 uses multilingual pretraining. To change the chatbot model, open the Model dropdown and select its name.
+
+[models.en]
+
+Model performance and recommended default
+
+The custom Transformer is the default because it achieved the highest overall test BLEU (12.2082), chrF (28.2979) and ROUGE-L (0.3136) among the three models. Its Arabic test BLEU was 14.3161, compared with mT5 at 8.8009 and LSTM at 8.2258. mT5 achieved the highest English test BLEU (10.9887). LSTM had the fastest measured batched inference, 7.28 ms per response. These scores use 400 held-out generation examples per model, not every possible conversation.
+
+[quality.en]"
+Generative RAG,AR02,ar,ما نتائج تقييم النماذج في اللغة العربية؟,True,quality.ar,"language.ar, quality.ar, usage.ar","language.ar, quality.ar",2,1,1,True,True,False,False,True,generative_evidence_selection,False,True,True,1.4089399996919383,546.0381150001012,550.4665630001,"اللغات وذاكرة سياق المحادثة
+
+تدعم نماذج الحوار الإنجليزية والعربية. يقدر الوضع التلقائي اللغة من الحروف؛ اختر اللغة يدوياً للرسائل المختلطة أو غير الواضحة. تستخدم النماذج أحدث خمس رسائل من الحوار وليست لها ذاكرة غير محدودة. تغيير اللغة يمسح السياق. لم يتم التحقق من دعم جميع اللهجات أو المزج بين اللغات.
+
+[language.ar]
+
+أداء النماذج وأفضل نموذج للعربية والإنجليزية
+
+المحول المخصص هو النموذج الافتراضي لأنه حقق أعلى BLEU إجمالي (12.2082) و chrF (28.2979) و ROUGE-L (0.3136) في الاختبار. بلغ BLEU العربي له 14.3161 مقابل 8.8009 لنموذج mT5 و8.2258 لنموذج LSTM. حقق mT5 أعلى BLEU إنجليزي (10.9887). كان LSTM الأسرع في الاستدلال الدفعي بمتوسط 7.28 مللي ثانية لكل رد. تستند النتائج إلى 400 مثال اختبار لكل نموذج ولا تضمن الجودة في كل محادثة.
+
+[quality.ar]"
+Generative RAG,AR05,ar,كيف يبحث نظام الاسترجاع عن المطاعم المناسبة؟,True,travel_rag.ar,"docs.ar, travel_rag.ar","docs.ar, travel_rag.ar",2,1,1,True,True,False,False,True,generative_evidence_selection,False,True,True,1.4769640001759399,571.939747000215,576.0922079998636,"الاسترجاع الهجين للسفر
+
+فعّل Hybrid RAG لاسترجاع السجلات المطابقة من قاعدة Multi3WOZ التي تحتوي على 6,100 سجل. يستخرج النظام القيود المدعومة ويرشح السجلات ثم يرتبها باستخدام TF-IDF على مستوى الحروف وتشابه جيب التمام. تعرض الواجهة السجلات المسترجعة بشكل منفصل عن الردود العصبية غير المتحقق منها. قاعدة البيانات ثابتة ولا تتحقق من الأسعار الحالية أو التوافر المباشر أو الحجوزات الفعلية.
+
+[travel_rag.ar]
+
+مساعد التوثيق
+
+يسترجع وضع مساعد التوثيق الأقسام المناسبة من دليل التطبيق ويعرض معرفات المصادر والأدلة. يعرض الوضع الاستخراجي فقرات التوثيق، أما الوضع التوليدي المحلي الاختياري فيطلب من نموذج تعليمات Ollama اختيار فقرات داعمة مطابقة ويرفض الاختيارات غير الموجودة في الأدلة المسترجعة. إذا لم يجد قسماً ذا صلة كافية يمتنع عن الإجابة. تبقى نماذج الحوار الثلاثة المقيمة دون تغيير.
+
+[docs.ar]"
+Generative RAG,AR06,ar,ما خطوات تثبيت وتشغيل تطبيق بولي شات؟,True,setup.ar,,,0,0,0,False,False,True,False,True,abstained_no_evidence,False,False,,1.7014939999171474,0.0,1.7051800000444928,لم أجد معلومات كافية للإجابة عن هذا السؤال في توثيق التطبيق.

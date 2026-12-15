@@ -1,0 +1,50 @@
+{
+    "project": "PolyChat AI",
+    "dataset": "Multi3WOZ",
+    "domain": "Customer Support and Travel Assistance",
+    "languages": [
+        "English",
+        "Arabic"
+    ],
+    "seed": 42,
+    "max_context_turns": 5,
+    "max_input_length": 192,
+    "max_target_length": 96,
+    "mt5_max_input": 256,
+    "mt5_max_target": 128,
+    "training_samples": 97519,
+    "validation_samples": 12450,
+    "test_samples": 12464,
+    "generation_test_samples_per_model": 400,
+    "total_test_generated_responses": 1200,
+    "generation_batch_size": 4,
+    "default_model": "Custom Transformer",
+    "rag_records": 6100,
+    "rag_method": "Bilingual slot extraction, structured filtering and character-level TF-IDF ranking",
+    "models": {
+        "LSTM": {
+            "checkpoint": "models/LSTM/best_model.pt",
+            "parameters": 13324992,
+            "training_epochs": 8,
+            "best_validation_loss": 2.23459199975012,
+            "checkpoint_verified": true
+        },
+        "Custom Transformer": {
+            "checkpoint": "models/Transformer/best_model.pt",
+            "parameters": 9626624,
+            "training_epochs": 8,
+            "best_validation_loss": 2.021432376851034,
+            "checkpoint_verified": true
+        },
+        "Pretrained mT5": {
+            "checkpoint": "models/mT5/full_training/best_model/model_state.pt",
+            "parameters": 300176768,
+            "training_epochs": 2,
+            "best_validation_loss": 1.4540967871040074,
+            "checkpoint_verified": true
+        }
+    },
+    "human_evaluation_scores_verified": false,
+    "latest_notebook_included": false,
+    "export_timestamp": "2026-12-09T23:32:57.291095"
+}
